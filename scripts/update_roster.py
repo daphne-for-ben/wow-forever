@@ -63,9 +63,18 @@ def main():
     with open(out_path, "w") as f:
         f.write(rendered)
 
+    # This VM reaches GitHub's SSH-over-443 endpoint through its HTTP egress
+    # proxy (see ~/.ssh/config). The git wrapper strips core.sshCommand from
+    # repo config, so the command travels in the environment instead.
+    env = dict(os.environ)
+    env["GIT_SSH_COMMAND"] = (
+        "ssh -F /home/hatch/.ssh/config "
+        "-i /home/hatch/.ssh/id_ed25519 -o IdentitiesOnly=yes"
+    )
+
     def git(*args):
         r = subprocess.run(["git", "-C", REPO, *args],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, env=env)
         if r.returncode != 0:
             fail(f"git {' '.join(args)} failed: {r.stderr.strip()}")
         return r.stdout.strip()
