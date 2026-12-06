@@ -6,15 +6,15 @@
    "stat": "Agility",
    "current": 67,
    "with_ah": 66,
-   "with_bis": 86,
-   "pct": 78
+   "with_bis": 84,
+   "pct": 80
   },
   {
    "stat": "Strength",
    "current": 37,
    "with_ah": 57,
-   "with_bis": 59,
-   "pct": 63
+   "with_bis": 60,
+   "pct": 62
   },
   {
    "stat": "Stamina",
@@ -34,7 +34,7 @@
    "stat": "Spirit",
    "current": 43,
    "with_ah": 37,
-   "with_bis": 31,
+   "with_bis": 34,
    "pct": 100
   },
   {
@@ -48,8 +48,8 @@
    "stat": "Attack Power",
    "current": 120,
    "with_ah": 139,
-   "with_bis": 171,
-   "pct": 70
+   "with_bis": 170,
+   "pct": 71
   },
   {
    "stat": "Health (est.)",
@@ -633,24 +633,22 @@
     "score": 185.4
    },
    "best": {
-    "name": "Forester's Axe of the Tiger",
+    "name": "Hammer of Orgrimmar",
     "stats": {
-     "agi": 2,
-     "str": 2,
+     "agi": 0,
+     "str": 3,
      "sta": 0,
      "int": 0,
-     "spi": 0,
+     "spi": 3,
      "armor": 0,
      "ap": 0,
-     "dps": 11.6,
-     "speed": 2.5,
-     "dmg": "20-38"
+     "dps": 12.4,
+     "speed": 2.9,
+     "dmg": "25-47"
     },
-    "score": 172.0,
-    "price": 4020,
-    "qty": 6,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 40s"
+    "score": 185.4,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
    },
    "value": null
   },
