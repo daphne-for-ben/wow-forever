@@ -5,23 +5,23 @@
   {
    "stat": "Agility",
    "current": 67,
-   "with_ah": 71,
-   "with_bis": 90,
-   "pct": 74
+   "with_ah": 66,
+   "with_bis": 86,
+   "pct": 78
   },
   {
    "stat": "Strength",
    "current": 37,
-   "with_ah": 51,
-   "with_bis": 49,
-   "pct": 76
+   "with_ah": 57,
+   "with_bis": 59,
+   "pct": 63
   },
   {
    "stat": "Stamina",
    "current": 51,
-   "with_ah": 52,
-   "with_bis": 55,
-   "pct": 93
+   "with_ah": 49,
+   "with_bis": 48,
+   "pct": 100
   },
   {
    "stat": "Intellect",
@@ -33,30 +33,30 @@
   {
    "stat": "Spirit",
    "current": 43,
-   "with_ah": 33,
+   "with_ah": 37,
    "with_bis": 31,
    "pct": 100
   },
   {
    "stat": "Armor",
    "current": 473,
-   "with_ah": 491,
-   "with_bis": 501,
-   "pct": 94
+   "with_ah": 494,
+   "with_bis": 500,
+   "pct": 95
   },
   {
    "stat": "Attack Power",
    "current": 120,
-   "with_ah": 138,
-   "with_bis": 155,
-   "pct": 77
+   "with_ah": 139,
+   "with_bis": 171,
+   "pct": 70
   },
   {
    "stat": "Health (est.)",
    "current": 685,
-   "with_ah": 695,
-   "with_bis": 725,
-   "pct": 94
+   "with_ah": 665,
+   "with_bis": 655,
+   "pct": 100
   }
  ],
  "slots": [
@@ -71,6 +71,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -91,6 +92,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -106,6 +108,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -129,6 +132,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -149,6 +153,7 @@
      "int": 0,
      "spi": 0,
      "armor": 12,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -156,42 +161,44 @@
     "score": 1.0
    },
    "best": {
-    "name": "Dark Leather Cloak",
+    "name": "Spiked Chain Cloak of the Tiger",
     "stats": {
      "agi": 3,
-     "str": 2,
+     "str": 3,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 18,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 475,
-    "qty": 140,
+    "score": 6.0,
+    "price": 9986,
+    "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 4s"
+    "source": "Auction House \u00b7 99s"
    },
    "value": {
-    "name": "Dark Leather Cloak",
+    "name": "Fortified Cloak of Agility",
     "stats": {
-     "agi": 3,
-     "str": 2,
+     "agi": 4,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 18,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 475,
-    "qty": 140,
-    "gain": 4.0,
-    "per_gold": 84.2
+    "score": 4.0,
+    "price": 595,
+    "qty": 4,
+    "gain": 3.0,
+    "per_gold": 50.4
    }
   },
   {
@@ -205,6 +212,7 @@
      "int": 0,
      "spi": 9,
      "armor": 89,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -212,42 +220,44 @@
     "score": 7.0
    },
    "best": {
-    "name": "Prospector's Chestpiece",
+    "name": "Bandit Jerkin of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 2,
-     "sta": 3,
+     "agi": 5,
+     "str": 5,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 82,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.9,
-    "price": 4100,
-    "qty": 13,
+    "score": 10.0,
+    "price": 8000,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 41s"
+    "source": "Auction House \u00b7 80s"
    },
    "value": {
-    "name": "Prospector's Chestpiece",
+    "name": "Feral Harness of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 2,
-     "sta": 3,
+     "agi": 5,
+     "str": 5,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 82,
+     "armor": 81,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.9,
-    "price": 4100,
-    "qty": 13,
-    "gain": 1.9,
-    "per_gold": 4.6
+    "score": 10.0,
+    "price": 5000,
+    "qty": 5,
+    "gain": 3.0,
+    "per_gold": 6.0
    }
   },
   {
@@ -261,6 +271,7 @@
      "int": 0,
      "spi": 0,
      "armor": 30,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -268,42 +279,44 @@
     "score": 2.0
    },
    "best": {
-    "name": "Bristlebark Bindings",
+    "name": "Scouting Bracers of the Tiger",
     "stats": {
      "agi": 3,
-     "str": 2,
+     "str": 3,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 35,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 2064,
-    "qty": 18,
+    "score": 6.0,
+    "price": 10000,
+    "qty": 4,
     "kind": "AH best",
-    "source": "Auction House \u00b7 20s"
+    "source": "Auction House \u00b7 1g 00s"
    },
    "value": {
-    "name": "Bristlebark Bindings",
+    "name": "Scouting Bracers of the Bear",
     "stats": {
-     "agi": 3,
-     "str": 2,
-     "sta": 0,
+     "agi": 0,
+     "str": 3,
+     "sta": 3,
      "int": 0,
      "spi": 0,
      "armor": 35,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 2064,
-    "qty": 18,
-    "gain": 3.0,
-    "per_gold": 14.5
+    "score": 3.9,
+    "price": 790,
+    "qty": 2,
+    "gain": 1.9,
+    "per_gold": 24.1
    }
   },
   {
@@ -317,6 +330,7 @@
      "int": 0,
      "spi": 0,
      "armor": 50,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -332,34 +346,36 @@
      "int": 0,
      "spi": 0,
      "armor": 52,
+     "ap": 10,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 10.0,
+    "score": 20.0,
     "source": "Wailing Caverns: Druid of the Fang \u00b7 Timesaver 20",
     "req": null,
     "bracket": 20,
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Prospector's Mitts",
+    "name": "Scouting Gloves of Strength",
     "stats": {
-     "agi": 2,
-     "str": 3,
+     "agi": 0,
+     "str": 6,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 47,
+     "armor": 51,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 450,
-    "qty": 22,
-    "gain": 1.1,
-    "per_gold": 24.4
+    "score": 6.0,
+    "price": 3000,
+    "qty": 1,
+    "gain": 2.1,
+    "per_gold": 7.0
    }
   },
   {
@@ -373,6 +389,7 @@
      "int": 0,
      "spi": 0,
      "armor": 39,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -388,6 +405,7 @@
      "int": 0,
      "spi": 0,
      "armor": 51,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -407,6 +425,7 @@
      "int": 0,
      "spi": 0,
      "armor": 46,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -429,6 +448,7 @@
      "int": 0,
      "spi": 0,
      "armor": 66,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -444,6 +464,7 @@
      "int": 0,
      "spi": 0,
      "armor": 72,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -463,6 +484,7 @@
      "int": 0,
      "spi": 0,
      "armor": 72,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -485,6 +507,7 @@
      "int": 0,
      "spi": 0,
      "armor": 53,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -492,23 +515,24 @@
     "score": 5.2
    },
    "best": {
-    "name": "Bristlebark Boots",
+    "name": "Scouting Boots of the Tiger",
     "stats": {
-     "agi": 5,
-     "str": 0,
-     "sta": 3,
+     "agi": 3,
+     "str": 3,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 57,
+     "armor": 56,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.9,
-    "price": 1915,
-    "qty": 16,
+    "score": 6.0,
+    "price": 7506,
+    "qty": 4,
     "kind": "AH best",
-    "source": "Auction House \u00b7 19s"
+    "source": "Auction House \u00b7 75s"
    },
    "value": {
     "name": "Bristlebark Boots",
@@ -519,6 +543,7 @@
      "int": 0,
      "spi": 0,
      "armor": 57,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -541,6 +566,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
@@ -548,42 +574,44 @@
     "score": 0.0
    },
    "best": {
-    "name": "Bounty Hunter's Ring",
+    "name": "Zircon Band of the Tiger",
     "stats": {
      "agi": 3,
-     "str": 0,
-     "sta": 1,
+     "str": 3,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 3.3,
-    "source": "Quest: Hezrul Bloodmark \u00b7 Timesaver 20",
-    "req": null,
-    "bracket": 20,
-    "kind": "Timesaver best"
+    "score": 6.0,
+    "price": 9999,
+    "qty": 2,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 99s"
    },
    "value": {
-    "name": "Ring of the Moon",
+    "name": "Viridian Band of the Boar",
     "stats": {
      "agi": 0,
-     "str": 1,
-     "sta": 3,
+     "str": 3,
+     "sta": 0,
      "int": 0,
-     "spi": 0,
+     "spi": 3,
      "armor": 0,
+     "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 1.9,
-    "price": 6969,
-    "qty": 11,
-    "gain": 1.9,
-    "per_gold": 2.7
+    "score": 3.0,
+    "price": 4800,
+    "qty": 2,
+    "gain": 3.0,
+    "per_gold": 6.2
    }
   },
   {
@@ -597,6 +625,7 @@
      "int": 0,
      "spi": 3,
      "armor": 0,
+     "ap": 0,
      "dps": 12.4,
      "speed": 2.9,
      "dmg": "25-47"
@@ -604,43 +633,26 @@
     "score": 185.4
    },
    "best": {
-    "name": "Guillotine Axe",
+    "name": "Forester's Axe of the Tiger",
     "stats": {
-     "agi": 3,
-     "str": 3,
+     "agi": 2,
+     "str": 2,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
-     "dps": 15.0,
-     "speed": 2.7,
-     "dmg": "28-53"
+     "ap": 0,
+     "dps": 11.6,
+     "speed": 2.5,
+     "dmg": "20-38"
     },
-    "score": 223.2,
-    "price": 59900,
-    "qty": 9,
+    "score": 172.0,
+    "price": 4020,
+    "qty": 6,
     "kind": "AH best",
-    "source": "Auction House \u00b7 5g 99s"
+    "source": "Auction House \u00b7 40s"
    },
-   "value": {
-    "name": "Razor's Edge",
-    "stats": {
-     "agi": 0,
-     "str": 4,
-     "sta": 0,
-     "int": 0,
-     "spi": 2,
-     "armor": 0,
-     "dps": 15.2,
-     "speed": 2.4,
-     "dmg": "25-48"
-    },
-    "score": 221.6,
-    "price": 11300,
-    "qty": 20,
-    "gain": 36.2,
-    "per_gold": 32.0
-   }
+   "value": null
   },
   {
    "slot": "OFF_HAND",
@@ -653,6 +665,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 13.6,
      "speed": 1.8,
      "dmg": "17-32"
@@ -673,6 +686,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 3.0,
      "speed": 2.2,
      "dmg": "4-9"
@@ -688,6 +702,7 @@
      "int": 0,
      "spi": 0,
      "armor": 0,
+     "ap": 0,
      "dps": 7.8,
      "speed": 2.3,
      "dmg": "12-24"
