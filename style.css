@@ -28,3 +28,5 @@ details.changes li{margin:2px 0}
 .portrait.big{width:44px;height:44px;vertical-align:-12px;margin-right:8px}
 .bar{display:inline-block;width:90px;height:9px;background:#e6e6e6;border-radius:99px;overflow:hidden;vertical-align:middle}
 .barfill{display:block;height:100%;background:#0a7d2e}
+.stack{display:flex;height:14px;border-radius:99px;overflow:hidden;background:#e6e6e6;margin:8px 0 4px}
+.stack .seg{display:block;height:100%}

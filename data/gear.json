@@ -80,6 +80,499 @@
    "pct": 92
   }
  ],
+ "gap": {
+  "Agility": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 2
+   },
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 5
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 5
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": -2
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 2
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 3
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 1
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 4
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 2
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 3
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 5
+   },
+   {
+    "item": "Privateer Musket",
+    "slot": "Ranged",
+    "amount": 2
+   }
+  ],
+  "Strength": [
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": 5
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 2
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 4
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 5
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 3
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": -3
+   }
+  ],
+  "Stamina": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 3
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": -3
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 3
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 1
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 2
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 2
+   },
+   {
+    "item": "Butcher's Slicer",
+    "slot": "Off hand",
+    "amount": -2
+   }
+  ],
+  "Intellect": [],
+  "Spirit": [
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 7
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": -9
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": -3
+   }
+  ],
+  "Armor": [
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 68
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 8
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": -7
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 5
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 2
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 10
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 12
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 8
+   }
+  ],
+  "Attack Power": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 2
+   },
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 5
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 5
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": 3
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 4
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 17
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 11
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 19
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 12
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 6
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 2
+   },
+   {
+    "item": "Butcher's Slicer",
+    "slot": "Off hand",
+    "amount": 6
+   },
+   {
+    "item": "Privateer Musket",
+    "slot": "Ranged",
+    "amount": 2
+   }
+  ],
+  "Health (est.)": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 30
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": -30
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 30
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 10
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 20
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 20
+   },
+   {
+    "item": "Butcher's Slicer",
+    "slot": "Off hand",
+    "amount": -20
+   }
+  ],
+  "Main Hand DPS": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 0.1
+   },
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 0.4
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 0.4
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": 0.2
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 0.3
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 1.2
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 0.8
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 1.4
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 0.9
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 0.4
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 3.4
+   },
+   {
+    "item": "Butcher's Slicer",
+    "slot": "Off hand",
+    "amount": 0.4
+   },
+   {
+    "item": "Privateer Musket",
+    "slot": "Ranged",
+    "amount": 0.1
+   }
+  ],
+  "Off Hand DPS": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 0.1
+   },
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 0.2
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 0.2
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": 0.1
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 0.1
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 0.6
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 0.4
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 0.7
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 0.4
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 0.2
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 0.1
+   },
+   {
+    "item": "Butcher's Slicer",
+    "slot": "Off hand",
+    "amount": 0.9
+   },
+   {
+    "item": "Privateer Musket",
+    "slot": "Ranged",
+    "amount": 0.1
+   }
+  ],
+  "Ranged DPS": [
+   {
+    "item": "Erudite's Amulet",
+    "slot": "Neck",
+    "amount": 0.1
+   },
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": 0.4
+   },
+   {
+    "item": "Glowing Lizardscale Cloak",
+    "slot": "Back",
+    "amount": 0.4
+   },
+   {
+    "item": "Bandit Jerkin of the Tiger",
+    "slot": "Chest",
+    "amount": -0.1
+   },
+   {
+    "item": "Scouting Bracers of the Tiger",
+    "slot": "Wrist",
+    "amount": 0.1
+   },
+   {
+    "item": "Gloves of the Fang",
+    "slot": "Hands",
+    "amount": 0.2
+   },
+   {
+    "item": "Belt of the Fang",
+    "slot": "Waist",
+    "amount": 0.1
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": 0.3
+   },
+   {
+    "item": "Footpads of the Fang",
+    "slot": "Feet",
+    "amount": 0.1
+   },
+   {
+    "item": "Zircon Band of the Tiger",
+    "slot": "Finger",
+    "amount": 0.2
+   },
+   {
+    "item": "Wingblade",
+    "slot": "Main hand",
+    "amount": 0.4
+   },
+   {
+    "item": "Privateer Musket",
+    "slot": "Ranged",
+    "amount": 4.9
+   }
+  ]
+ },
  "slots": [
   {
    "slot": "HEAD",
