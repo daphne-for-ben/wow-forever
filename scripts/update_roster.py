@@ -25,6 +25,103 @@ def fail(msg):
     sys.exit(1)
 
 
+CLASS_COLORS = {
+    "Mage": "#69CCF0", "Hunter": "#ABD473", "Priest": "#e8e8e8",
+    "Warrior": "#C79C6E", "Paladin": "#F58CBA", "Rogue": "#FFF569",
+    "Shaman": "#0070DE", "Druid": "#FF7D0A", "Warlock": "#9482C9",
+}
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def fmt_date(iso):
+    y, m, d = (int(p) for p in iso.split("-"))
+    return f"{MONTHS[m - 1]} {d}, {y}"
+
+
+def fmt_date_short(iso):
+    y, m, d = (int(p) for p in iso.split("-"))
+    return f"{MONTHS[m - 1]} {d}"
+
+
+def render_index(snapshots):
+    """Regenerate index.html from the snapshots: newest is the roster,
+    gains and the summary card are computed against the previous one."""
+    newest = snapshots[-1]
+    prev = snapshots[-2] if len(snapshots) > 1 else None
+    old = {m["name"]: m["level"] for m in prev["members"]} if prev else {}
+    members = sorted(newest["members"], key=lambda m: (-m["level"], m["name"]))
+
+    gains, joined = [], []
+    for m in members:
+        if m["name"] not in old:
+            joined.append(m)
+        elif m["level"] > old[m["name"]]:
+            gains.append((m, old[m["name"]]))
+    left = [n for n in old if n not in {m["name"] for m in members}] if prev else []
+
+    card = ""
+    if prev:
+        parts = []
+        if gains:
+            parts.append(
+                f"{len(gains)} member{'s' if len(gains) != 1 else ''} leveled up — "
+                + ", ".join(f"{m['name']} {o}→{m['level']}"
+                            for m, o in sorted(gains, key=lambda g: -g[0]["level"])))
+        if joined:
+            parts.append("joined: " + ", ".join(
+                f"{m['name']} ({m['level']})" for m in joined))
+        if left:
+            parts.append("left: " + ", ".join(left))
+        if not gains and not joined and not left:
+            parts.append("No changes.")
+        else:
+            parts.append("No leaves or rank changes." if not left else "")
+        card = (f'<div class="card"><strong>Since {fmt_date_short(prev["snapshot_date"])}:</strong> '
+                + ". ".join(p for p in parts if p) + ".</div>")
+
+    rows = []
+    for m in members:
+        gain = ""
+        if m["name"] in old and m["level"] > old[m["name"]]:
+            gain = f'<span class="gain">+{m["level"] - old[m["name"]]}</span>'
+        elif m["name"] not in old and prev:
+            gain = '<span class="gain">new</span>'
+        rank = m["rank"]
+        rows.append(
+            f"<tr><td>{m['name']}</td>"
+            f"<td><span class='cls' style='background:{CLASS_COLORS.get(m['class'], '#888')}'>{m['class']}</span></td>"
+            f"<td>{m['race']}</td><td class='num'>{m['level']}</td>"
+            f"<td class='num'>{gain}</td><td>{rank}</td></tr>")
+
+    def ordinal(n):
+        if 11 <= n % 100 <= 13:
+            return f"{n}th"
+        return f"{n}" + {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+
+    charles_line = ""
+    for i, m in enumerate(members, 1):
+        if m["name"] == "Charles Rottig":
+            charles_line = (f'<p class="muted">Charles Rottig ({m["race"]} {m["class"]}, '
+                            f'rank {m["rank"]}) is level {m["level"]} — '
+                            f'{ordinal(i)} of {len(members)} by level.</p>')
+            break
+
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eastern Front — WoW Forever guild roster</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><a href="index.html">Roster</a></nav>
+<h1>Eastern Front</h1>
+<p class="muted">WoW Forever · Horde · US Normal · founded Nov 30, 2026 · {len(members)} members · last snapshot {fmt_date(newest["snapshot_date"])}</p>
+{card}
+<table><tr><th>Member</th><th>Class</th><th>Race</th><th class="num">Level</th><th class="num">Gain</th><th>Rank</th></tr>
+{chr(10).join(rows)}
+</table>
+{charles_line}
+<footer>Data: roster snapshots in <code>data/roster.json</code>, pulled directly from Blizzard's Battle.net API (the source of record) and cross-checked against <a href="https://hyjal.cc/armory/guild/us/eastern-front">hyjal.cc</a>. Each snapshot's <code>sources</code> field records its provenance and the cross-check result. No AI touches the data after it is published — the site is plain HTML and JSON files in this repo.</footer>
+</body></html>
+"""
+
+
 def main():
     files = sorted(glob.glob(SNAPSHOT_GLOB))
     if not files:
@@ -51,17 +148,24 @@ def main():
     # Validate the exact bytes we are about to publish.
     json.loads(rendered)
 
-    old = None
-    if os.path.exists(out_path):
-        with open(out_path) as f:
-            old = f.read()
-    if old == rendered:
-        print(f"update_roster: data/roster.json already at {newest['snapshot_date']} "
+    index_path = os.path.join(REPO, "index.html")
+    rendered_index = render_index(snapshots)
+
+    def current(path):
+        if os.path.exists(path):
+            with open(path) as f:
+                return f.read()
+        return None
+
+    if current(out_path) == rendered and current(index_path) == rendered_index:
+        print(f"update_roster: site already at {newest['snapshot_date']} "
               f"({len(newest['members'])} members) — nothing to do")
         return
 
     with open(out_path, "w") as f:
         f.write(rendered)
+    with open(index_path, "w") as f:
+        f.write(rendered_index)
 
     # This VM reaches GitHub's SSH-over-443 endpoint through its HTTP egress
     # proxy (see ~/.ssh/config). The git wrapper strips core.sshCommand from
@@ -79,7 +183,7 @@ def main():
             fail(f"git {' '.join(args)} failed: {r.stderr.strip()}")
         return r.stdout.strip()
 
-    git("add", "data/roster.json")
+    git("add", "data/roster.json", "index.html", "scripts/update_roster.py")
     git("commit", "-m", f"Roster snapshot {newest['snapshot_date']} "
                         f"({len(newest['members'])} members)")
     git("push", "origin", "main")
