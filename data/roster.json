@@ -356,162 +356,186 @@
    "founded": "2026-11-30",
    "snapshot_date": "2026-12-06",
    "sources": [
-    "Battle.net API direct pull 2026-12-06 via Doppler-fetched credentials (daily_update.py): /data/wow/guild/eastern-front/roster, namespace profile-forever-us; raw JSON in ~/workspace/wow-forever/api-pulls/2026-12-06-*"
+    "Battle.net API direct pull 2026-12-06 via Doppler-fetched credentials: /data/wow/guild/eastern-front/roster, namespace profile-forever-us; class/race names resolved from the static playable-class/playable-race indexes; raw JSON in ~/workspace/wow-forever/api-pulls/2026-12-06-*",
+    "hyjal.cc cross-check 2026-12-06 - all 22 members and every level agree with the API pull",
+    "Snapshot regenerated 2026-12-06 by daily_update.py after a name-join fix (API splits name/surname); members identical to the original pull"
    ],
    "members": [
     {
-     "name": "Simpocalypse",
+     "name": "Simpocalypse Walter",
      "level": 43,
      "class": "?",
      "race": "?",
-     "rank": "Guild Master"
+     "rank": "Guild Master",
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/225/66487521-avatar.jpg"
     },
     {
-     "name": "Buffalobill",
+     "name": "Buffalobill Tanner",
      "level": 31,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/157/32708509-avatar.jpg"
     },
     {
-     "name": "Forgotten",
+     "name": "Forgotten Istari",
      "level": 30,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/129/25546369-avatar.jpg"
     },
     {
-     "name": "Alastor",
+     "name": "Alastor Canaan",
      "level": 26,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6929/234/20018154-avatar.jpg"
     },
     {
-     "name": "Lindsy",
+     "name": "Lindsy Graham",
      "level": 22,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/53/20735541-avatar.jpg"
     },
     {
-     "name": "Specialagent",
+     "name": "Specialagent Alex",
      "level": 21,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6794/83/96954963-avatar.jpg"
     },
     {
-     "name": "Sneakysneaky",
+     "name": "Sneakysneaky Lemonsneaky",
      "level": 20,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/255/81537791-avatar.jpg"
     },
     {
-     "name": "Annatar",
+     "name": "Annatar Kriskringle",
      "level": 19,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/202/99568330-avatar.jpg"
     },
     {
-     "name": "Cato",
+     "name": "Cato Eureka",
      "level": 19,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6796/46/96523054-avatar.jpg"
     },
     {
-     "name": "Suzerain",
+     "name": "Suzerain Scootcoot",
      "level": 19,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/185/81537465-avatar.jpg"
     },
     {
-     "name": "Charles",
+     "name": "Charles Rottig",
      "level": 18,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/100/100527204-avatar.jpg"
     },
     {
-     "name": "Stunning",
+     "name": "Stunning Browncow",
      "level": 17,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/51/79402035-avatar.jpg"
     },
     {
-     "name": "Ashleyriott",
+     "name": "Ashleyriott Horde",
      "level": 16,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/230/94976230-avatar.jpg"
     },
     {
-     "name": "Serowene",
+     "name": "Serowene Reaper",
      "level": 16,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6797/63/8261439-avatar.jpg"
     },
     {
-     "name": "Acting",
+     "name": "Acting Commissioner",
      "level": 15,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/75/102829899-avatar.jpg"
     },
     {
-     "name": "Hawk",
+     "name": "Hawk Swagger",
      "level": 15,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/117/86298229-avatar.jpg"
     },
     {
-     "name": "Herc",
+     "name": "Herc Mulligan",
      "level": 14,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/83/67373395-avatar.jpg"
     },
     {
-     "name": "Thud",
+     "name": "Thud Vetinari",
      "level": 14,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/9/101484809-avatar.jpg"
     },
     {
-     "name": "Mandos",
+     "name": "Mandos Escapee",
      "level": 13,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/200/103958728-avatar.jpg"
     },
     {
-     "name": "Blahyblahy",
+     "name": "Blahyblahy Disco",
      "level": 12,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
     },
     {
-     "name": "Whatin",
+     "name": "Whatin Shamnation",
      "level": 12,
      "class": "?",
      "race": "?",
-     "rank": 3
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/0/78094080-avatar.jpg"
     },
     {
-     "name": "Imogene",
+     "name": "Imogene Lekalk",
      "level": 10,
      "class": "?",
      "race": "?",
-     "rank": 2
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/66/76467522-avatar.jpg"
     }
    ]
   }
