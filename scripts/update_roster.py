@@ -143,9 +143,8 @@ def render_index(snapshots, portraits=None):
             break
 
     return f"""<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eastern Front — WoW Forever guild roster</title><link rel="stylesheet" href="style.css?v=3"><script src="theme.js?v=3"></script></head><body>
-<div class="themeswitch" role="group" aria-label="Theme"><button data-settheme="light">Light</button><button data-settheme="dark">Dark</button><button data-settheme="horde">Horde</button><button data-settheme="barbie">Barbie</button></div>
-<nav><a href="index.html">Roster</a></nav>
+<title>Eastern Front — WoW Forever guild roster</title><link rel="stylesheet" href="style.css?v=4"><script src="theme.js?v=4"></script></head><body>
+<div class="topbar"><nav class="crumbs"><span class="here">Eastern Front</span></nav><div class="themegroup"><span class="themelabel">Theme</span><div class="themeswitch" role="group" aria-label="Theme"><button data-settheme="light">Light</button><button data-settheme="dark">Dark</button><button data-settheme="horde">Horde</button><button data-settheme="barbie">Barbie</button></div></div></div>
 <h1>Eastern Front</h1>
 <p class="muted">WoW Forever · Horde · US Normal · founded Nov 30, 2026 · {len(members)} members · last snapshot {fmt_date(newest["snapshot_date"])}</p>
 {card}

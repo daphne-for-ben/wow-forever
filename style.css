@@ -91,7 +91,15 @@ details.changes li{margin:2px 0}
 .gbar{position:absolute;top:2px;height:16px;border-radius:5px;color:#fff;font-size:11.5px;font-weight:700;line-height:16px;text-align:center;white-space:nowrap;overflow:hidden}
 .gmark{position:absolute;top:-2px;width:2px;height:24px;background:var(--neg)}
 .gtick{position:absolute;top:0;font-size:11px;color:var(--muted);transform:translateX(-50%)}
-.themeswitch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.crumbs{font-size:14.5px}
+.crumbs a{text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .sep{color:var(--muted);margin:0 7px;font-weight:400}
+.crumbs .here{font-weight:700;color:var(--text)}
+.themegroup{display:flex;align-items:center;gap:8px}
+.themelabel{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.themeswitch{display:flex;gap:6px;flex-wrap:wrap}
 .themeswitch button{font:inherit;font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--border);background:var(--cardbg);color:var(--text);cursor:pointer}
 .themeswitch button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 @media (max-width:560px){
