@@ -356,185 +356,162 @@
    "founded": "2026-11-30",
    "snapshot_date": "2026-12-06",
    "sources": [
-    "Battle.net API direct pull 2026-12-06 ~10:56 EST via Doppler-fetched credentials (helper forever_pull.py): /data/wow/guild/eastern-front/roster, namespace profile-forever-us; class/race names resolved from the static-forever-us playable-class/playable-race indexes; raw JSON in ~/workspace/wow-forever/api-pulls/2026-12-06-*",
-    "hyjal.cc cross-check 2026-12-06 (https://hyjal.cc/armory/guild/us/eastern-front) - all 22 members and every level agree with the API pull"
+    "Battle.net API direct pull 2026-12-06 via Doppler-fetched credentials (daily_update.py): /data/wow/guild/eastern-front/roster, namespace profile-forever-us; raw JSON in ~/workspace/wow-forever/api-pulls/2026-12-06-*"
    ],
    "members": [
     {
-     "name": "Simpocalypse Walter",
+     "name": "Simpocalypse",
      "level": 43,
-     "class": "Mage",
-     "race": "Undead",
-     "rank": "Guild Master",
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/225/66487521-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": "Guild Master"
     },
     {
-     "name": "Buffalobill Tanner",
+     "name": "Buffalobill",
      "level": 31,
-     "class": "Hunter",
-     "race": "Windshaper Skyborne",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/157/32708509-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Forgotten Istari",
+     "name": "Forgotten",
      "level": 30,
-     "class": "Mage",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/129/25546369-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Alastor Canaan",
+     "name": "Alastor",
      "level": 26,
-     "class": "Priest",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6929/234/20018154-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Lindsy Graham",
+     "name": "Lindsy",
      "level": 22,
-     "class": "Warrior",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/53/20735541-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Specialagent Alex",
+     "name": "Specialagent",
      "level": 21,
-     "class": "Priest",
-     "race": "Troll",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6794/83/96954963-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Sneakysneaky Lemonsneaky",
+     "name": "Sneakysneaky",
      "level": 20,
-     "class": "Rogue",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/255/81537791-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Annatar Kriskringle",
+     "name": "Annatar",
      "level": 19,
-     "class": "Paladin",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/202/99568330-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Cato Eureka",
+     "name": "Cato",
      "level": 19,
-     "class": "Shaman",
-     "race": "Orc",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6796/46/96523054-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Suzerain Scootcoot",
+     "name": "Suzerain",
      "level": 19,
-     "class": "Paladin",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/185/81537465-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Charles Rottig",
+     "name": "Charles",
      "level": 18,
-     "class": "Rogue",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/100/100527204-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Stunning Browncow",
+     "name": "Stunning",
      "level": 17,
-     "class": "Druid",
-     "race": "Tauren",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/51/79402035-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Ashleyriott Horde",
+     "name": "Ashleyriott",
      "level": 16,
-     "class": "Priest",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/230/94976230-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Serowene Reaper",
+     "name": "Serowene",
      "level": 16,
-     "class": "Warlock",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6797/63/8261439-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Acting Commissioner",
+     "name": "Acting",
      "level": 15,
-     "class": "Hunter",
-     "race": "Windshaper Skyborne",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/75/102829899-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Hawk Swagger",
+     "name": "Hawk",
      "level": 15,
-     "class": "Hunter",
-     "race": "Orc",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/117/86298229-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Herc Mulligan",
+     "name": "Herc",
      "level": 14,
-     "class": "Warrior",
-     "race": "Orc",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/83/67373395-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Thud Vetinari",
+     "name": "Thud",
      "level": 14,
-     "class": "Warrior",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/9/101484809-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Mandos Escapee",
+     "name": "Mandos",
      "level": 13,
-     "class": "Priest",
-     "race": "Undead",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/200/103958728-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Blahyblahy Disco",
+     "name": "Blahyblahy",
      "level": 12,
-     "class": "Priest",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     },
     {
-     "name": "Whatin Shamnation",
+     "name": "Whatin",
      "level": 12,
-     "class": "Shaman",
-     "race": "Troll",
-     "rank": 3,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/0/78094080-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 3
     },
     {
-     "name": "Imogene Lekalk",
+     "name": "Imogene",
      "level": 10,
-     "class": "Paladin",
-     "race": "Undead",
-     "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/66/76467522-avatar.jpg"
+     "class": "?",
+     "race": "?",
+     "rank": 2
     }
    ]
   }
