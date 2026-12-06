@@ -6,22 +6,22 @@
    "stat": "Agility",
    "current": 67,
    "with_ah": 66,
-   "with_bis": 84,
-   "pct": 80
+   "with_bis": 99,
+   "pct": 68
   },
   {
    "stat": "Strength",
    "current": 37,
    "with_ah": 57,
-   "with_bis": 60,
-   "pct": 62
+   "with_bis": 53,
+   "pct": 70
   },
   {
    "stat": "Stamina",
    "current": 51,
    "with_ah": 49,
-   "with_bis": 48,
-   "pct": 100
+   "with_bis": 57,
+   "pct": 89
   },
   {
    "stat": "Intellect",
@@ -34,29 +34,29 @@
    "stat": "Spirit",
    "current": 43,
    "with_ah": 37,
-   "with_bis": 34,
+   "with_bis": 38,
    "pct": 100
   },
   {
    "stat": "Armor",
    "current": 473,
    "with_ah": 494,
-   "with_bis": 500,
-   "pct": 95
+   "with_bis": 579,
+   "pct": 82
   },
   {
    "stat": "Attack Power",
    "current": 120,
    "with_ah": 139,
-   "with_bis": 170,
-   "pct": 71
+   "with_bis": 214,
+   "pct": 56
   },
   {
    "stat": "Health (est.)",
    "current": 685,
    "with_ah": 665,
-   "with_bis": 655,
-   "pct": 100
+   "with_bis": 745,
+   "pct": 92
   }
  ],
  "slots": [
@@ -139,7 +139,26 @@
     },
     "score": 0.0
    },
-   "best": null,
+   "best": {
+    "name": "Serpent's Shoulders",
+    "stats": {
+     "agi": 5,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 7,
+     "armor": 68,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "source": "Wailing Caverns: Lady Anacondra \u00b7 Timesaver 20",
+    "req": 18,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
    "value": null
   },
   {
@@ -161,24 +180,24 @@
     "score": 1.0
    },
    "best": {
-    "name": "Spiked Chain Cloak of the Tiger",
+    "name": "Glowing Lizardscale Cloak",
     "stats": {
-     "agi": 3,
-     "str": 3,
+     "agi": 6,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 18,
+     "armor": 20,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 6.0,
-    "price": 9986,
-    "qty": 3,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 99s"
+    "source": "Wailing Caverns: Skum \u00b7 Timesaver 20",
+    "req": 18,
+    "bracket": 20,
+    "kind": "Timesaver best"
    },
    "value": {
     "name": "Fortified Cloak of Agility",
@@ -397,24 +416,24 @@
     "score": 2.6
    },
    "best": {
-    "name": "Deviate Scale Belt",
+    "name": "Belt of the Fang",
     "stats": {
-     "agi": 5,
-     "str": 3,
-     "sta": 6,
+     "agi": 3,
+     "str": 0,
+     "sta": 5,
      "int": 0,
      "spi": 0,
-     "armor": 51,
-     "ap": 0,
+     "armor": 49,
+     "ap": 10,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 9.8,
-    "price": 12470,
-    "qty": 27,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 1g 24s"
+    "score": 14.5,
+    "source": "Wailing Caverns: Lady Anacondra \u00b7 Timesaver 20",
+    "req": 16,
+    "bracket": 20,
+    "kind": "Timesaver best"
    },
    "value": {
     "name": "Forest Leather Belt",
@@ -456,24 +475,24 @@
     "score": 5.9
    },
    "best": {
-    "name": "Dark Leather Pants",
+    "name": "Leggings of the Fang",
     "stats": {
-     "agi": 8,
-     "str": 0,
-     "sta": 0,
+     "agi": 9,
+     "str": 5,
+     "sta": 4,
      "int": 0,
      "spi": 0,
-     "armor": 72,
-     "ap": 0,
+     "armor": 78,
+     "ap": 10,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 1087,
-    "qty": 146,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 10s"
+    "score": 25.2,
+    "source": "Wailing Caverns: Lord Cobrahn \u00b7 Timesaver 20",
+    "req": 17,
+    "bracket": 20,
+    "kind": "Timesaver best"
    },
    "value": {
     "name": "Dark Leather Pants",
@@ -515,24 +534,24 @@
     "score": 5.2
    },
    "best": {
-    "name": "Scouting Boots of the Tiger",
+    "name": "Footpads of the Fang",
     "stats": {
-     "agi": 3,
-     "str": 3,
-     "sta": 0,
+     "agi": 6,
+     "str": 0,
+     "sta": 6,
      "int": 0,
      "spi": 0,
-     "armor": 56,
-     "ap": 0,
+     "armor": 61,
+     "ap": 10,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 7506,
-    "qty": 4,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 75s"
+    "score": 17.8,
+    "source": "Wailing Caverns: Lord Serpentis \u00b7 Timesaver 20",
+    "req": 17,
+    "bracket": 20,
+    "kind": "Timesaver best"
    },
    "value": {
     "name": "Bristlebark Boots",
@@ -633,22 +652,24 @@
     "score": 185.4
    },
    "best": {
-    "name": "Hammer of Orgrimmar",
+    "name": "Wingblade",
     "stats": {
-     "agi": 0,
-     "str": 3,
-     "sta": 0,
+     "agi": 5,
+     "str": 0,
+     "sta": 2,
      "int": 0,
-     "spi": 3,
+     "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 12.4,
-     "speed": 2.9,
-     "dmg": "25-47"
+     "dps": 15.68,
+     "speed": 2.2,
+     "dmg": "24-45"
     },
-    "score": 185.4,
-    "already": true,
-    "source": "nothing in today's sources beats what he has"
+    "score": 228.3,
+    "source": "Quest: Leaders of the Fang (Wailing Caverns) \u00b7 Timesaver 20",
+    "req": null,
+    "bracket": 20,
+    "kind": "Timesaver best"
    },
    "value": null
   },
@@ -670,7 +691,26 @@
     },
     "score": 191.9
    },
-   "best": null,
+   "best": {
+    "name": "Butcher's Slicer",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "ap": 6,
+     "dps": 15.0,
+     "speed": 2.9,
+     "dmg": "30-57"
+    },
+    "score": 216.9,
+    "source": "Shadowfang Keep: Razorclaw the Butcher \u00b7 Timesaver 20",
+    "req": 18,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
    "value": null
   },
   {
