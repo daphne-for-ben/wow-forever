@@ -118,9 +118,12 @@ def render_index(snapshots, portraits=None):
             ini = "".join(w[0] for w in m["name"].split()[:2]).upper()
             face = (f'<span class="portrait fallback" '
                     f'style="background:{CLASS_COLORS.get(m["class"], "#888")}">{ini}</span>')
+        nm_html = m["name"]
+        if m["name"] == "Charles Rottig":
+            nm_html = '<a href="charles.html">Charles Rottig</a>'
         rows.append(
             f'<tr><td><span class="who">{face}<span class="whotxt">'
-            f'<span class="nm">{m["name"]}</span>'
+            f'<span class="nm">{nm_html}</span>'
             f'<span class="sub2"><span class="cls" style="background:{CLASS_COLORS.get(m["class"], "#888")}">{m["class"]}</span>{m["race"]}</span>'
             f"</span></span></td>"
             f"<td class='num'>{m['level']}</td>"
