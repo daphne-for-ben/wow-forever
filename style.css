@@ -30,3 +30,12 @@ details.changes li{margin:2px 0}
 .barfill{display:block;height:100%;background:#0a7d2e}
 .stack{display:flex;height:14px;border-radius:99px;overflow:hidden;background:#e6e6e6;margin:8px 0 4px}
 .stack .seg{display:block;height:100%}
+.gantt{margin:10px 0 4px}
+.grow{display:flex;align-items:center;gap:10px;margin:5px 0}
+.gname{flex:0 0 128px;font-size:13.5px;text-align:right}
+.gtrack{position:relative;flex:1;height:20px;background:#f3f3f3;border-radius:6px}
+.gtrack.axis{background:none;height:14px}
+.gbar{position:absolute;top:2px;height:16px;border-radius:5px;color:#fff;font-size:11.5px;font-weight:700;line-height:16px;text-align:center;white-space:nowrap;overflow:hidden}
+.gmark{position:absolute;top:-2px;width:2px;height:24px;background:#b03030}
+.gtick{position:absolute;top:0;font-size:11px;color:#666;transform:translateX(-50%)}
+@media (max-width:560px){.gname{flex-basis:92px;font-size:12px}}
