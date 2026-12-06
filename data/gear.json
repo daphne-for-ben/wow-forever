@@ -1,0 +1,704 @@
+{
+ "character": "Charles Rottig",
+ "level": 18,
+ "summary": [
+  {
+   "stat": "Agility",
+   "current": 67,
+   "with_ah": 71,
+   "with_bis": 90,
+   "pct": 74
+  },
+  {
+   "stat": "Strength",
+   "current": 37,
+   "with_ah": 51,
+   "with_bis": 49,
+   "pct": 76
+  },
+  {
+   "stat": "Stamina",
+   "current": 51,
+   "with_ah": 52,
+   "with_bis": 55,
+   "pct": 93
+  },
+  {
+   "stat": "Intellect",
+   "current": 21,
+   "with_ah": 21,
+   "with_bis": 21,
+   "pct": 100
+  },
+  {
+   "stat": "Spirit",
+   "current": 43,
+   "with_ah": 33,
+   "with_bis": 31,
+   "pct": 100
+  },
+  {
+   "stat": "Armor",
+   "current": 473,
+   "with_ah": 491,
+   "with_bis": 501,
+   "pct": 94
+  },
+  {
+   "stat": "Attack Power",
+   "current": 120,
+   "with_ah": 138,
+   "with_bis": 155,
+   "pct": 77
+  },
+  {
+   "stat": "Health (est.)",
+   "current": 685,
+   "with_ah": 695,
+   "with_bis": 725,
+   "pct": 94
+  }
+ ],
+ "slots": [
+  {
+   "slot": "HEAD",
+   "have": {
+    "name": "(empty)",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 0.0
+   },
+   "best": null,
+   "value": null
+  },
+  {
+   "slot": "NECK",
+   "have": {
+    "name": "(empty)",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 0.0
+   },
+   "best": {
+    "name": "Erudite's Amulet",
+    "stats": {
+     "agi": 2,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 2.9,
+    "source": "Quest: Friend of the Library \u00b7 Timesaver 20",
+    "req": null,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
+   "value": null
+  },
+  {
+   "slot": "SHOULDER",
+   "have": {
+    "name": "(empty)",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 0.0
+   },
+   "best": null,
+   "value": null
+  },
+  {
+   "slot": "BACK",
+   "have": {
+    "name": "Embossed Leather Cloak",
+    "stats": {
+     "agi": 1,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 12,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 1.0
+   },
+   "best": {
+    "name": "Dark Leather Cloak",
+    "stats": {
+     "agi": 3,
+     "str": 2,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 18,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "price": 475,
+    "qty": 140,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 4s"
+   },
+   "value": {
+    "name": "Dark Leather Cloak",
+    "stats": {
+     "agi": 3,
+     "str": 2,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 18,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "price": 475,
+    "qty": 140,
+    "gain": 4.0,
+    "per_gold": 84.2
+   }
+  },
+  {
+   "slot": "CHEST",
+   "have": {
+    "name": "Bloodied Chestwraps",
+    "stats": {
+     "agi": 7,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 9,
+     "armor": 89,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 7.0
+   },
+   "best": {
+    "name": "Prospector's Chestpiece",
+    "stats": {
+     "agi": 6,
+     "str": 2,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 82,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.9,
+    "price": 4100,
+    "qty": 13,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 41s"
+   },
+   "value": {
+    "name": "Prospector's Chestpiece",
+    "stats": {
+     "agi": 6,
+     "str": 2,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 82,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.9,
+    "price": 4100,
+    "qty": 13,
+    "gain": 1.9,
+    "per_gold": 4.6
+   }
+  },
+  {
+   "slot": "WRIST",
+   "have": {
+    "name": "Light Leather Bracers",
+    "stats": {
+     "agi": 1,
+     "str": 1,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 30,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 2.0
+   },
+   "best": {
+    "name": "Bristlebark Bindings",
+    "stats": {
+     "agi": 3,
+     "str": 2,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 35,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "price": 2064,
+    "qty": 18,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 20s"
+   },
+   "value": {
+    "name": "Bristlebark Bindings",
+    "stats": {
+     "agi": 3,
+     "str": 2,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 35,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "price": 2064,
+    "qty": 18,
+    "gain": 3.0,
+    "per_gold": 14.5
+   }
+  },
+  {
+   "slot": "HANDS",
+   "have": {
+    "name": "Rigid Gloves of the Monkey",
+    "stats": {
+     "agi": 3,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 50,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 3.9
+   },
+   "best": {
+    "name": "Gloves of the Fang",
+    "stats": {
+     "agi": 6,
+     "str": 4,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 52,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 10.0,
+    "source": "Wailing Caverns: Druid of the Fang \u00b7 Timesaver 20",
+    "req": null,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
+   "value": {
+    "name": "Prospector's Mitts",
+    "stats": {
+     "agi": 2,
+     "str": 3,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 47,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.0,
+    "price": 450,
+    "qty": 22,
+    "gain": 1.1,
+    "per_gold": 24.4
+   }
+  },
+  {
+   "slot": "WAIST",
+   "have": {
+    "name": "Lupine Cord of the Monkey",
+    "stats": {
+     "agi": 2,
+     "str": 0,
+     "sta": 2,
+     "int": 0,
+     "spi": 0,
+     "armor": 39,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 2.6
+   },
+   "best": {
+    "name": "Deviate Scale Belt",
+    "stats": {
+     "agi": 5,
+     "str": 3,
+     "sta": 6,
+     "int": 0,
+     "spi": 0,
+     "armor": 51,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 9.8,
+    "price": 12470,
+    "qty": 27,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 1g 24s"
+   },
+   "value": {
+    "name": "Forest Leather Belt",
+    "stats": {
+     "agi": 0,
+     "str": 4,
+     "sta": 4,
+     "int": 0,
+     "spi": 0,
+     "armor": 46,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.2,
+    "price": 800,
+    "qty": 14,
+    "gain": 2.6,
+    "per_gold": 32.5
+   }
+  },
+  {
+   "slot": "LEGS",
+   "have": {
+    "name": "Light Leather Pants",
+    "stats": {
+     "agi": 5,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 66,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.9
+   },
+   "best": {
+    "name": "Dark Leather Pants",
+    "stats": {
+     "agi": 8,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 72,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.0,
+    "price": 1087,
+    "qty": 146,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 10s"
+   },
+   "value": {
+    "name": "Dark Leather Pants",
+    "stats": {
+     "agi": 8,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 72,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.0,
+    "price": 1087,
+    "qty": 146,
+    "gain": 2.1,
+    "per_gold": 19.3
+   }
+  },
+  {
+   "slot": "FEET",
+   "have": {
+    "name": "Dark Leather Boots",
+    "stats": {
+     "agi": 4,
+     "str": 0,
+     "sta": 4,
+     "int": 0,
+     "spi": 0,
+     "armor": 53,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.2
+   },
+   "best": {
+    "name": "Bristlebark Boots",
+    "stats": {
+     "agi": 5,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 57,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.9,
+    "price": 1915,
+    "qty": 16,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 19s"
+   },
+   "value": {
+    "name": "Bristlebark Boots",
+    "stats": {
+     "agi": 5,
+     "str": 0,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 57,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 5.9,
+    "price": 1915,
+    "qty": 16,
+    "gain": 0.7,
+    "per_gold": 3.7
+   }
+  },
+  {
+   "slot": "FINGER",
+   "have": {
+    "name": "(empty)",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 0.0
+   },
+   "best": {
+    "name": "Bounty Hunter's Ring",
+    "stats": {
+     "agi": 3,
+     "str": 0,
+     "sta": 1,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 3.3,
+    "source": "Quest: Hezrul Bloodmark \u00b7 Timesaver 20",
+    "req": null,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
+   "value": {
+    "name": "Ring of the Moon",
+    "stats": {
+     "agi": 0,
+     "str": 1,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 1.9,
+    "price": 6969,
+    "qty": 11,
+    "gain": 1.9,
+    "per_gold": 2.7
+   }
+  },
+  {
+   "slot": "MAIN_HAND",
+   "have": {
+    "name": "Hammer of Orgrimmar",
+    "stats": {
+     "agi": 0,
+     "str": 3,
+     "sta": 0,
+     "int": 0,
+     "spi": 3,
+     "armor": 0,
+     "dps": 12.4,
+     "speed": 2.9,
+     "dmg": "25-47"
+    },
+    "score": 185.4
+   },
+   "best": {
+    "name": "Guillotine Axe",
+    "stats": {
+     "agi": 3,
+     "str": 3,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 15.0,
+     "speed": 2.7,
+     "dmg": "28-53"
+    },
+    "score": 223.2,
+    "price": 59900,
+    "qty": 9,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 5g 99s"
+   },
+   "value": {
+    "name": "Razor's Edge",
+    "stats": {
+     "agi": 0,
+     "str": 4,
+     "sta": 0,
+     "int": 0,
+     "spi": 2,
+     "armor": 0,
+     "dps": 15.2,
+     "speed": 2.4,
+     "dmg": "25-48"
+    },
+    "score": 221.6,
+    "price": 11300,
+    "qty": 20,
+    "gain": 36.2,
+    "per_gold": 32.0
+   }
+  },
+  {
+   "slot": "OFF_HAND",
+   "have": {
+    "name": "Meathook Slicer",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 5,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 13.6,
+     "speed": 1.8,
+     "dmg": "17-32"
+    },
+    "score": 191.9
+   },
+   "best": null,
+   "value": null
+  },
+  {
+   "slot": "RANGED",
+   "have": {
+    "name": "Balanced Throwing Dagger",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 3.0,
+     "speed": 2.2,
+     "dmg": "4-9"
+    },
+    "score": 42.0
+   },
+   "best": {
+    "name": "Privateer Musket",
+    "stats": {
+     "agi": 2,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "dps": 7.8,
+     "speed": 2.3,
+     "dmg": "12-24"
+    },
+    "score": 111.2,
+    "source": "Quest: The Guns of Northwatch \u00b7 Timesaver 20",
+    "req": null,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
+   "value": null
+  }
+ ]
+}
