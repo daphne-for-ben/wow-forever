@@ -44,7 +44,23 @@ def fmt_date_short(iso):
     return f"{MONTHS[m - 1]} {d}"
 
 
-def render_index(snapshots):
+def slugify(full_name):
+    return full_name.lower().replace(" ", "-")
+
+
+def load_portraits():
+    """Latest character-media pull (api-pulls/) -> {slug: avatar URL}."""
+    files = sorted(glob.glob(os.path.expanduser(
+        "~/workspace/wow-forever/api-pulls/*-character-media.json")))
+    if not files:
+        return {}
+    with open(files[-1]) as f:
+        media = json.load(f)
+    return {slug: assets["avatar"] for slug, assets in media.items()
+            if assets.get("avatar")}
+
+
+def render_index(snapshots, portraits=None):
     """Regenerate index.html from the snapshots: newest is the roster,
     gains and the summary card are computed against the previous one."""
     newest = snapshots[-1]
@@ -60,25 +76,32 @@ def render_index(snapshots):
             gains.append((m, old[m["name"]]))
     left = [n for n in old if n not in {m["name"] for m in members}] if prev else []
 
+    portraits = portraits or {}
     card = ""
     if prev:
-        parts = []
+        net = len(members) - len(prev["members"])
+        headline = (f"<strong>Since {fmt_date_short(prev['snapshot_date'])}:</strong> "
+                    f"{len(gains)} level gain{'s' if len(gains) != 1 else ''} · "
+                    f"{len(joined)} joined · {len(left)} left · "
+                    f"{len(members)} members (net {'+' if net >= 0 else ''}{net})")
+        sections = []
         if gains:
-            parts.append(
-                f"{len(gains)} member{'s' if len(gains) != 1 else ''} leveled up — "
-                + ", ".join(f"{m['name']} {o}→{m['level']}"
-                            for m, o in sorted(gains, key=lambda g: -g[0]["level"])))
+            items = "".join(
+                f"<li>{m['name']} {o} → {m['level']}</li>"
+                for m, o in sorted(gains, key=lambda g: -g[0]["level"]))
+            sections.append(f"<h3>Level gains</h3><ul>{items}</ul>")
         if joined:
-            parts.append("joined: " + ", ".join(
-                f"{m['name']} ({m['level']})" for m in joined))
+            items = "".join(
+                f"<li>{m['name']} — level {m['level']} {m['class']}</li>"
+                for m in joined)
+            sections.append(f"<h3>Joined</h3><ul>{items}</ul>")
         if left:
-            parts.append("left: " + ", ".join(left))
-        if not gains and not joined and not left:
-            parts.append("No changes.")
-        else:
-            parts.append("No leaves or rank changes." if not left else "")
-        card = (f'<div class="card"><strong>Since {fmt_date_short(prev["snapshot_date"])}:</strong> '
-                + ". ".join(p for p in parts if p) + ".</div>")
+            items = "".join(f"<li>{n}</li>" for n in left)
+            sections.append(f"<h3>Left</h3><ul>{items}</ul>")
+        if not sections:
+            sections.append("<p>No changes since the last snapshot.</p>")
+        card = (f'<details class="card changes"><summary>{headline}</summary>'
+                + "".join(sections) + "</details>")
 
     rows = []
     for m in members:
@@ -88,8 +111,15 @@ def render_index(snapshots):
         elif m["name"] not in old and prev:
             gain = '<span class="gain">new</span>'
         rank = m["rank"]
+        url = portraits.get(slugify(m["name"]))
+        if url:
+            face = f'<img class="portrait" src="{url}" alt="" loading="lazy">'
+        else:
+            ini = "".join(w[0] for w in m["name"].split()[:2]).upper()
+            face = (f'<span class="portrait fallback" '
+                    f'style="background:{CLASS_COLORS.get(m["class"], "#888")}">{ini}</span>')
         rows.append(
-            f"<tr><td>{m['name']}</td>"
+            f'<tr><td><span class="who">{face}{m["name"]}</span></td>'
             f"<td><span class='cls' style='background:{CLASS_COLORS.get(m['class'], '#888')}'>{m['class']}</span></td>"
             f"<td>{m['race']}</td><td class='num'>{m['level']}</td>"
             f"<td class='num'>{gain}</td><td>{rank}</td></tr>")
@@ -141,6 +171,13 @@ def main():
 
     snapshots.sort(key=lambda s: s["snapshot_date"])
     newest = snapshots[-1]
+
+    portraits = load_portraits()
+    for snap in snapshots:
+        for m in snap["members"]:
+            url = portraits.get(slugify(m["name"]))
+            if url:
+                m["portrait"] = url
     payload = {"snapshots": snapshots}
 
     out_path = os.path.join(REPO, "data", "roster.json")
@@ -149,7 +186,7 @@ def main():
     json.loads(rendered)
 
     index_path = os.path.join(REPO, "index.html")
-    rendered_index = render_index(snapshots)
+    rendered_index = render_index(snapshots, portraits)
 
     def current(path):
         if os.path.exists(path):
@@ -183,7 +220,8 @@ def main():
             fail(f"git {' '.join(args)} failed: {r.stderr.strip()}")
         return r.stdout.strip()
 
-    git("add", "data/roster.json", "index.html", "scripts/update_roster.py")
+    git("add", "data/roster.json", "index.html", "style.css",
+        "scripts/update_roster.py")
     git("commit", "-m", f"Roster snapshot {newest['snapshot_date']} "
                         f"({len(newest['members'])} members)")
     git("push", "origin", "main")
