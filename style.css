@@ -75,6 +75,14 @@ details.changes li{margin:2px 0}
 .barfill{display:block;height:100%;background:var(--accent)}
 .stack{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--track);margin:8px 0 4px}
 .stack .seg{display:block;height:100%}
+:root, [data-theme="light"]{--seg1:#0a7d2e;--seg2:#69CCF0;--seg3:#F58CBA;--seg4:#FF7D0A;--seg5:#9482C9;--seg6:#C79C6E;--segtail:#d9d9d9}
+[data-theme="dark"]{--seg1:#4cc38a;--seg2:#6cb2f5;--seg3:#f28bb4;--seg4:#ffb35c;--seg5:#b39ddb;--seg6:#d9a05b;--segtail:#3a3f47}
+[data-theme="horde"]{--seg1:#e03131;--seg2:#e8762d;--seg3:#e0a526;--seg4:#c96f2e;--seg5:#a63d2f;--seg6:#d9c27a;--segtail:#4a3428}
+[data-theme="barbie"]{--seg1:#e0218a;--seg2:#f06bb0;--seg3:#b565d8;--seg4:#ff8fb2;--seg5:#e75480;--seg6:#c2187a;--segtail:#fad3e3}
+.stack .s1{background:var(--seg1)}.stack .s2{background:var(--seg2)}
+.stack .s3{background:var(--seg3)}.stack .s4{background:var(--seg4)}
+.stack .s5{background:var(--seg5)}.stack .s6{background:var(--seg6)}
+.stack .segtail{background:var(--segtail)}
 .gantt{margin:10px 0 4px}
 .grow{display:flex;align-items:center;gap:10px;margin:5px 0}
 .gname{flex:0 0 128px;font-size:13.5px;text-align:right}
