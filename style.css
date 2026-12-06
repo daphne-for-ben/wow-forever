@@ -100,6 +100,10 @@ details.changes li{margin:2px 0}
 .themegroup{display:flex;align-items:center;gap:8px}
 .themelabel{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
 .themeswitch{display:flex;gap:6px;flex-wrap:wrap}
+.dcard .dname{font-weight:700;font-size:16.5px;margin-bottom:2px}
+.dcard>ul{margin:4px 0 6px;padding-left:20px}
+.dcard>ul li{margin:2px 0}
+.dcard details{border-top:1px solid var(--border);padding-top:6px}
 .themeswitch button{font:inherit;font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--border);background:var(--cardbg);color:var(--text);cursor:pointer}
 .themeswitch button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 @media (max-width:560px){
