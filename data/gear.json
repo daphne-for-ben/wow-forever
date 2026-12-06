@@ -5,28 +5,28 @@
   {
    "stat": "Agility",
    "current": 67,
-   "with_ah": 68,
+   "with_ah": 70,
    "with_bis": 99,
    "pct": 68
   },
   {
    "stat": "Strength",
    "current": 37,
-   "with_ah": 58,
+   "with_ah": 55,
    "with_bis": 53,
    "pct": 70
   },
   {
    "stat": "Stamina",
    "current": 51,
-   "with_ah": 46,
+   "with_ah": 49,
    "with_bis": 57,
    "pct": 89
   },
   {
    "stat": "Intellect",
    "current": 21,
-   "with_ah": 24,
+   "with_ah": 21,
    "with_bis": 21,
    "pct": 100
   },
@@ -40,14 +40,14 @@
   {
    "stat": "Armor",
    "current": 473,
-   "with_ah": 494,
+   "with_ah": 495,
    "with_bis": 579,
    "pct": 82
   },
   {
    "stat": "Attack Power",
    "current": 120,
-   "with_ah": 142,
+   "with_ah": 141,
    "with_bis": 214,
    "pct": 56
   },
@@ -61,21 +61,21 @@
   {
    "stat": "Off Hand DPS",
    "current": 11.1,
-   "with_ah": 11.9,
+   "with_ah": 11.8,
    "with_bis": 15.1,
    "pct": 73
   },
   {
    "stat": "Ranged DPS",
    "current": 12.4,
-   "with_ah": 12.5,
+   "with_ah": 12.6,
    "with_bis": 19.5,
    "pct": 64
   },
   {
    "stat": "Health (est.)",
    "current": 685,
-   "with_ah": 635,
+   "with_ah": 665,
    "with_bis": 745,
    "pct": 92
   }
@@ -714,12 +714,12 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Spiked Chain Cloak of the Falcon",
+    "name": "Spiked Chain Cloak of Strength",
     "stats": {
-     "agi": 3,
-     "str": 0,
+     "agi": 0,
+     "str": 4,
      "sta": 0,
-     "int": 3,
+     "int": 0,
      "spi": 0,
      "armor": 18,
      "ap": 0,
@@ -727,11 +727,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 3.0,
-    "price": 659,
-    "qty": 2,
-    "gain": 2.0,
-    "per_gold": 30.3
+    "score": 4.0,
+    "price": 686,
+    "qty": 1,
+    "gain": 3.0,
+    "per_gold": 43.7
    }
   },
   {
@@ -767,30 +767,30 @@
      "dmg": ""
     },
     "score": 10.0,
-    "price": 7999,
-    "qty": 3,
+    "price": 8000,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 79s"
+    "source": "Auction House \u00b7 80s"
    },
    "value": {
-    "name": "Feral Harness of the Tiger",
+    "name": "Prospector's Chestpiece",
     "stats": {
-     "agi": 5,
-     "str": 5,
-     "sta": 0,
+     "agi": 6,
+     "str": 2,
+     "sta": 3,
      "int": 0,
      "spi": 0,
-     "armor": 81,
+     "armor": 82,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 10.0,
-    "price": 5000,
-    "qty": 5,
-    "gain": 3.0,
-    "per_gold": 6.0
+    "score": 8.9,
+    "price": 3699,
+    "qty": 15,
+    "gain": 1.9,
+    "per_gold": 5.1
    }
   },
   {
@@ -826,10 +826,10 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 10000,
-    "qty": 4,
+    "price": 10155,
+    "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 00s"
+    "source": "Auction House \u00b7 1g 01s"
    },
    "value": {
     "name": "Scouting Bracers of the Tiger",
@@ -846,10 +846,10 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 10000,
-    "qty": 4,
+    "price": 10155,
+    "qty": 3,
     "gain": 4.0,
-    "per_gold": 4.0
+    "per_gold": 3.9
    }
   },
   {
@@ -1023,8 +1023,8 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 1086,
-    "qty": 116,
+    "price": 1087,
+    "qty": 128,
     "gain": 2.1,
     "per_gold": 19.3
    }
@@ -1083,7 +1083,7 @@
     },
     "score": 5.9,
     "price": 2200,
-    "qty": 13,
+    "qty": 11,
     "gain": 0.7,
     "per_gold": 3.2
    }
@@ -1127,10 +1127,10 @@
     "source": "Auction House \u00b7 2g 16s"
    },
    "value": {
-    "name": "Zircon Band of Strength",
+    "name": "Zircon Band of Agility",
     "stats": {
-     "agi": 0,
-     "str": 4,
+     "agi": 4,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -1141,10 +1141,10 @@
      "dmg": ""
     },
     "score": 4.0,
-    "price": 6050,
-    "qty": 2,
+    "price": 10000,
+    "qty": 1,
     "gain": 4.0,
-    "per_gold": 6.6
+    "per_gold": 4.0
    }
   },
   {
