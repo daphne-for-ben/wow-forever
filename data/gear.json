@@ -52,6 +52,27 @@
    "pct": 56
   },
   {
+   "stat": "Main Hand DPS",
+   "current": 21.0,
+   "with_ah": 22.3,
+   "with_bis": 31.0,
+   "pct": 68
+  },
+  {
+   "stat": "Off Hand DPS",
+   "current": 11.1,
+   "with_ah": 11.8,
+   "with_bis": 15.1,
+   "pct": 73
+  },
+  {
+   "stat": "Ranged DPS",
+   "current": 12.4,
+   "with_ah": 12.4,
+   "with_bis": 19.5,
+   "pct": 64
+  },
+  {
    "stat": "Health (est.)",
    "current": 685,
    "with_ah": 665,
