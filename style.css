@@ -8,6 +8,16 @@ th{font-size:12px;text-transform:uppercase;color:#666}.num{text-align:right;font
 .price{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 footer{margin-top:32px;border-top:1px solid #ddd;padding-top:12px;font-size:13px;color:#666}
 .who{display:flex;align-items:center;gap:9px}
+.whotxt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.nm{font-weight:600}
+.sub2{display:flex;align-items:center;gap:6px;color:#666;font-size:13px}
+@media (max-width:560px){
+body{padding:18px 10px}
+h1{font-size:22px}
+th,td{padding:6px 5px}
+.portrait{width:30px;height:30px}
+details.changes summary{font-size:14px}
+}
 .portrait{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;background:#eee}
 .portrait.fallback{display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#111}
 tbody tr:nth-child(even),table tr:nth-child(even){background:#fafafa}

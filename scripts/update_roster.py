@@ -119,9 +119,11 @@ def render_index(snapshots, portraits=None):
             face = (f'<span class="portrait fallback" '
                     f'style="background:{CLASS_COLORS.get(m["class"], "#888")}">{ini}</span>')
         rows.append(
-            f'<tr><td><span class="who">{face}{m["name"]}</span></td>'
-            f"<td><span class='cls' style='background:{CLASS_COLORS.get(m['class'], '#888')}'>{m['class']}</span></td>"
-            f"<td>{m['race']}</td><td class='num'>{m['level']}</td>"
+            f'<tr><td><span class="who">{face}<span class="whotxt">'
+            f'<span class="nm">{m["name"]}</span>'
+            f'<span class="sub2"><span class="cls" style="background:{CLASS_COLORS.get(m["class"], "#888")}">{m["class"]}</span>{m["race"]}</span>'
+            f"</span></span></td>"
+            f"<td class='num'>{m['level']}</td>"
             f"<td class='num'>{gain}</td><td>{rank}</td></tr>")
 
     def ordinal(n):
@@ -143,7 +145,7 @@ def render_index(snapshots, portraits=None):
 <h1>Eastern Front</h1>
 <p class="muted">WoW Forever · Horde · US Normal · founded Nov 30, 2026 · {len(members)} members · last snapshot {fmt_date(newest["snapshot_date"])}</p>
 {card}
-<table><tr><th>Member</th><th>Class</th><th>Race</th><th class="num">Level</th><th class="num">Gain</th><th>Rank</th></tr>
+<table><tr><th>Member</th><th class="num">Level</th><th class="num">Gain</th><th>Rank</th></tr>
 {chr(10).join(rows)}
 </table>
 {charles_line}
