@@ -1,87 +1,92 @@
 {
  "character": "Charles Rottig",
- "level": 19,
+ "level": 20,
  "summary": [
   {
    "stat": "Agility",
-   "current": 71,
+   "current": 76,
    "with_ah": 76,
-   "with_bis": 101,
-   "pct": 70
+   "with_bis": 111,
+   "pct": 68
   },
   {
    "stat": "Strength",
-   "current": 35,
-   "with_ah": 59,
-   "with_bis": 54,
-   "pct": 65
+   "current": 44,
+   "with_ah": 69,
+   "with_bis": 55,
+   "pct": 80
   },
   {
    "stat": "Stamina",
-   "current": 53,
-   "with_ah": 44,
-   "with_bis": 57,
-   "pct": 93
+   "current": 63,
+   "with_ah": 55,
+   "with_bis": 76,
+   "pct": 83
   },
   {
    "stat": "Intellect",
-   "current": 21,
-   "with_ah": 21,
-   "with_bis": 21,
+   "current": 28,
+   "with_ah": 28,
+   "with_bis": 22,
    "pct": 100
   },
   {
    "stat": "Spirit",
-   "current": 46,
-   "with_ah": 39,
+   "current": 50,
+   "with_ah": 44,
    "with_bis": 39,
    "pct": 100
   },
   {
    "stat": "Armor",
-   "current": 488,
-   "with_ah": 506,
-   "with_bis": 588,
-   "pct": 83
+   "current": 581,
+   "with_ah": 596,
+   "with_bis": 679,
+   "pct": 86
   },
   {
    "stat": "Attack Power",
-   "current": 124,
-   "with_ah": 153,
-   "with_bis": 219,
-   "pct": 57
+   "current": 146,
+   "with_ah": 171,
+   "with_bis": 238,
+   "pct": 61
   },
   {
    "stat": "Main Hand DPS",
-   "current": 23.5,
-   "with_ah": 25.5,
-   "with_bis": 31.3,
-   "pct": 75
+   "current": 25.0,
+   "with_ah": 26.8,
+   "with_bis": 32.7,
+   "pct": 77
   },
   {
    "stat": "Off Hand DPS",
-   "current": 11.2,
-   "with_ah": 12.3,
-   "with_bis": 15.3,
-   "pct": 73
+   "current": 12.0,
+   "with_ah": 12.9,
+   "with_bis": 16.0,
+   "pct": 75
   },
   {
    "stat": "Ranged DPS",
-   "current": 13.1,
-   "with_ah": 13.4,
-   "with_bis": 20.0,
-   "pct": 65
+   "current": 14.3,
+   "with_ah": 14.3,
+   "with_bis": 21.6,
+   "pct": 66
   },
   {
    "stat": "Health (est.)",
-   "current": 736,
-   "with_ah": 646,
-   "with_bis": 776,
-   "pct": 95
+   "current": 898,
+   "with_ah": 818,
+   "with_bis": 1028,
+   "pct": 87
   }
  ],
  "gap": {
   "Agility": [
+   {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 8
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
@@ -98,12 +103,12 @@
     "amount": 5
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
-    "amount": -2
+    "amount": -1
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 2
    },
@@ -118,17 +123,12 @@
     "amount": -1
    },
    {
-    "item": "Leggings of the Fang",
-    "slot": "Legs",
-    "amount": 4
-   },
-   {
     "item": "Footpads of the Fang",
     "slot": "Feet",
     "amount": 2
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 3
    },
@@ -145,12 +145,17 @@
   ],
   "Strength": [
    {
-    "item": "Bandit Jerkin of the Tiger",
-    "slot": "Chest",
-    "amount": 5
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": -3
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 6
+   },
+   {
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 2
    },
@@ -162,15 +167,20 @@
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
-    "amount": 5
+    "amount": -1
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 3
    }
   ],
   "Stamina": [
+   {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 10
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
@@ -184,11 +194,6 @@
    {
     "item": "Belt of the Fang",
     "slot": "Waist",
-    "amount": 1
-   },
-   {
-    "item": "Leggings of the Fang",
-    "slot": "Legs",
     "amount": 1
    },
    {
@@ -207,7 +212,13 @@
     "amount": -2
    }
   ],
-  "Intellect": [],
+  "Intellect": [
+   {
+    "item": "Serpent's Shoulders",
+    "slot": "Shoulder",
+    "amount": -6
+   }
+  ],
   "Spirit": [
    {
     "item": "Serpent's Shoulders",
@@ -215,9 +226,14 @@
     "amount": 7
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
     "amount": -9
+   },
+   {
+    "item": "Leggings of the Fang",
+    "slot": "Legs",
+    "amount": -4
    },
    {
     "item": "Wingblade",
@@ -227,9 +243,14 @@
   ],
   "Armor": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 76
+   },
+   {
     "item": "Serpent's Shoulders",
     "slot": "Shoulder",
-    "amount": 68
+    "amount": 1
    },
    {
     "item": "Glowing Lizardscale Cloak",
@@ -237,14 +258,14 @@
     "amount": 8
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
-    "amount": -7
+    "amount": -3
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
-    "amount": 6
+    "amount": 7
    },
    {
     "item": "Gloves of the Fang",
@@ -259,7 +280,7 @@
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
-    "amount": 12
+    "amount": -4
    },
    {
     "item": "Footpads of the Fang",
@@ -269,6 +290,11 @@
   ],
   "Attack Power": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 8
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 2
@@ -276,7 +302,7 @@
    {
     "item": "Serpent's Shoulders",
     "slot": "Shoulder",
-    "amount": 5
+    "amount": 2
    },
    {
     "item": "Glowing Lizardscale Cloak",
@@ -284,12 +310,12 @@
     "amount": 5
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
-    "amount": 3
+    "amount": 5
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 4
    },
@@ -306,7 +332,7 @@
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
-    "amount": 19
+    "amount": 9
    },
    {
     "item": "Footpads of the Fang",
@@ -314,7 +340,7 @@
     "amount": 12
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 6
    },
@@ -336,6 +362,11 @@
   ],
   "Health (est.)": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 100
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 30
@@ -348,11 +379,6 @@
    {
     "item": "Belt of the Fang",
     "slot": "Waist",
-    "amount": 10
-   },
-   {
-    "item": "Leggings of the Fang",
-    "slot": "Legs",
     "amount": 10
    },
    {
@@ -373,6 +399,11 @@
   ],
   "Main Hand DPS": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 0.6
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
@@ -380,7 +411,7 @@
    {
     "item": "Serpent's Shoulders",
     "slot": "Shoulder",
-    "amount": 0.4
+    "amount": 0.1
    },
    {
     "item": "Glowing Lizardscale Cloak",
@@ -388,12 +419,12 @@
     "amount": 0.4
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
-    "amount": 0.2
+    "amount": 0.4
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.3
    },
@@ -410,7 +441,7 @@
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
-    "amount": 1.4
+    "amount": 0.6
    },
    {
     "item": "Footpads of the Fang",
@@ -418,7 +449,7 @@
     "amount": 0.9
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.4
    },
@@ -440,6 +471,11 @@
   ],
   "Off Hand DPS": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 0.3
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
@@ -447,7 +483,7 @@
    {
     "item": "Serpent's Shoulders",
     "slot": "Shoulder",
-    "amount": 0.2
+    "amount": 0.1
    },
    {
     "item": "Glowing Lizardscale Cloak",
@@ -455,12 +491,12 @@
     "amount": 0.2
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
-    "amount": 0.1
+    "amount": 0.2
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -477,7 +513,7 @@
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
-    "amount": 0.7
+    "amount": 0.3
    },
    {
     "item": "Footpads of the Fang",
@@ -485,7 +521,7 @@
     "amount": 0.4
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.2
    },
@@ -507,6 +543,11 @@
   ],
   "Ranged DPS": [
    {
+    "item": "Brawler's Leather Hood",
+    "slot": "Head",
+    "amount": 0.6
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
@@ -522,12 +563,12 @@
     "amount": 0.4
    },
    {
-    "item": "Bandit Jerkin of the Tiger",
+    "item": "Scouting Tunic of the Tiger",
     "slot": "Chest",
     "amount": -0.1
    },
    {
-    "item": "Wrangler's Wristbands of the Tiger",
+    "item": "Robust Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -542,17 +583,12 @@
     "amount": -0.1
    },
    {
-    "item": "Leggings of the Fang",
-    "slot": "Legs",
-    "amount": 0.3
-   },
-   {
     "item": "Footpads of the Fang",
     "slot": "Feet",
     "amount": 0.1
    },
    {
-    "item": "Viridian Band of the Tiger",
+    "item": "Prairie Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.2
    },
@@ -587,7 +623,26 @@
     },
     "score": 0.0
    },
-   "best": null,
+   "best": {
+    "name": "Brawler's Leather Hood",
+    "stats": {
+     "agi": 8,
+     "str": 0,
+     "sta": 10,
+     "int": 0,
+     "spi": 0,
+     "armor": 76,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 11.0,
+    "source": "Crafted: Leatherworking \u00b7 Timesaver 20",
+    "req": 20,
+    "bracket": 20,
+    "kind": "Timesaver best"
+   },
    "value": null
   },
   {
@@ -633,20 +688,20 @@
   {
    "slot": "SHOULDER",
    "have": {
-    "name": "(empty)",
+    "name": "Tanned Shoulderpads",
     "stats": {
      "agi": 0,
-     "str": 0,
+     "str": 3,
      "sta": 0,
-     "int": 0,
+     "int": 6,
      "spi": 0,
-     "armor": 0,
+     "armor": 67,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 0.0
+    "score": 3.0
    },
    "best": {
     "name": "Serpent's Shoulders",
@@ -709,24 +764,24 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Superior Cloak of the Tiger",
+    "name": "Ivycloth Cloak of the Boar",
     "stats": {
-     "agi": 3,
+     "agi": 0,
      "str": 3,
      "sta": 0,
      "int": 0,
-     "spi": 0,
+     "spi": 3,
      "armor": 19,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 1800,
-    "qty": 2,
-    "gain": 5.0,
-    "per_gold": 27.8
+    "score": 3.0,
+    "price": 880,
+    "qty": 1,
+    "gain": 2.0,
+    "per_gold": 22.7
    }
   },
   {
@@ -748,44 +803,44 @@
     "score": 7.0
    },
    "best": {
-    "name": "Bandit Jerkin of the Tiger",
+    "name": "Scouting Tunic of the Tiger",
     "stats": {
-     "agi": 5,
-     "str": 5,
+     "agi": 6,
+     "str": 6,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 82,
+     "armor": 86,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 10.0,
-    "price": 9900,
+    "score": 12.0,
+    "price": 30459,
     "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 99s"
+    "source": "Auction House \u00b7 3g 04s"
    },
    "value": {
-    "name": "Prospector's Chestpiece",
+    "name": "Scouting Tunic of the Tiger",
     "stats": {
      "agi": 6,
-     "str": 2,
-     "sta": 3,
+     "str": 6,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 82,
+     "armor": 86,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.9,
-    "price": 5000,
-    "qty": 17,
-    "gain": 1.9,
-    "per_gold": 3.8
+    "score": 12.0,
+    "price": 30459,
+    "qty": 3,
+    "gain": 5.0,
+    "per_gold": 1.6
    }
   },
   {
@@ -807,30 +862,10 @@
     "score": 2.0
    },
    "best": {
-    "name": "Wrangler's Wristbands of the Tiger",
+    "name": "Robust Bracers of the Tiger",
     "stats": {
      "agi": 3,
      "str": 3,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 36,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 6.0,
-    "price": 12800,
-    "qty": 2,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 1g 28s"
-   },
-   "value": {
-    "name": "Forest Leather Bracers",
-    "stats": {
-     "agi": 5,
-     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -840,11 +875,31 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 2745,
-    "qty": 17,
-    "gain": 3.0,
-    "per_gold": 10.9
+    "score": 6.0,
+    "price": 11200,
+    "qty": 2,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 1g 12s"
+   },
+   "value": {
+    "name": "Wrangler's Wristbands of the Bear",
+    "stats": {
+     "agi": 0,
+     "str": 3,
+     "sta": 3,
+     "int": 0,
+     "spi": 0,
+     "armor": 36,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 3.9,
+    "price": 4899,
+    "qty": 2,
+    "gain": 1.9,
+    "per_gold": 3.9
    }
   },
   {
@@ -900,10 +955,10 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 1200,
-    "qty": 25,
+    "price": 1149,
+    "qty": 13,
     "gain": 4.1,
-    "per_gold": 34.2
+    "per_gold": 35.7
    }
   },
   {
@@ -945,43 +1000,43 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Wrangler's Belt of the Tiger",
+    "name": "Superior Belt of the Tiger",
     "stats": {
      "agi": 4,
      "str": 4,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 47,
+     "armor": 48,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 8.0,
-    "price": 6000,
-    "qty": 4,
+    "price": 10500,
+    "qty": 1,
     "gain": 2.8,
-    "per_gold": 4.7
+    "per_gold": 2.7
    }
   },
   {
    "slot": "LEGS",
    "have": {
-    "name": "Light Leather Pants",
+    "name": "Brawler's Leather Pants",
     "stats": {
-     "agi": 5,
-     "str": 0,
-     "sta": 3,
+     "agi": 9,
+     "str": 6,
+     "sta": 4,
      "int": 0,
-     "spi": 0,
-     "armor": 66,
+     "spi": 4,
+     "armor": 82,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.9
+    "score": 16.2
    },
    "best": {
     "name": "Leggings of the Fang",
@@ -1003,26 +1058,7 @@
     "bracket": 20,
     "kind": "Timesaver best"
    },
-   "value": {
-    "name": "Rigid Leggings of the Tiger",
-    "stats": {
-     "agi": 5,
-     "str": 5,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 73,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 10.0,
-    "price": 4000,
-    "qty": 1,
-    "gain": 4.1,
-    "per_gold": 10.2
-   }
+   "value": null
   },
   {
    "slot": "FEET",
@@ -1077,10 +1113,10 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 2000,
-    "qty": 4,
+    "price": 994,
+    "qty": 1,
     "gain": 0.8,
-    "per_gold": 4.0
+    "per_gold": 8.0
    }
   },
   {
@@ -1102,7 +1138,7 @@
     "score": 0.0
    },
    "best": {
-    "name": "Viridian Band of the Tiger",
+    "name": "Prairie Ring of the Tiger",
     "stats": {
      "agi": 3,
      "str": 3,
@@ -1116,30 +1152,30 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 19999,
-    "qty": 4,
+    "price": 33320,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 99s"
+    "source": "Auction House \u00b7 3g 33s"
    },
    "value": {
-    "name": "Demon Band",
+    "name": "Zircon Band of the Tiger",
     "stats": {
-     "agi": 0,
-     "str": 4,
-     "sta": 2,
+     "agi": 3,
+     "str": 3,
+     "sta": 0,
      "int": 0,
-     "spi": 2,
+     "spi": 0,
      "armor": 0,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 4.6,
-    "price": 6799,
-    "qty": 21,
-    "gain": 4.6,
-    "per_gold": 6.8
+    "score": 6.0,
+    "price": 10000,
+    "qty": 5,
+    "gain": 6.0,
+    "per_gold": 6.0
    }
   },
   {
