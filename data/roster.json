@@ -154,7 +154,7 @@
      "race": "Undead",
      "class": "Priest",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "name": "Mandos Escapee",
@@ -329,7 +329,7 @@
      "name": "Blahyblahy Disco",
      "race": "Undead",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "class": "Paladin",
@@ -519,7 +519,7 @@
      "class": "Priest",
      "race": "Undead",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "name": "Whatin Shamnation",
@@ -708,7 +708,7 @@
      "class": "Priest",
      "race": "Undead",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "name": "Whatin Shamnation",
@@ -905,7 +905,7 @@
      "class": "Priest",
      "race": "Undead",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "name": "Imogene Lekalk",
@@ -1094,7 +1094,7 @@
      "class": "Priest",
      "race": "Undead",
      "rank": 2,
-     "portrait": "https://render.worldofwarcraft.com/forever-us/character/88/73363544-avatar.jpg"
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
     },
     {
      "name": "Imogene Lekalk",
@@ -1116,6 +1116,209 @@
      "level": 6,
      "class": "Hunter",
      "race": "Orc",
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "guild": "Eastern Front",
+   "faction": "Horde",
+   "region": "US",
+   "ruleset": "Normal",
+   "founded": "2026-11-30",
+   "snapshot_date": "2026-12-10",
+   "sources": [
+    "Battle.net API direct pull 2026-12-10 via Doppler-fetched credentials (daily_update.py): /data/wow/guild/eastern-front/roster, namespace profile-forever-us; raw JSON in ~/workspace/wow-forever/api-pulls/2026-12-10-*"
+   ],
+   "members": [
+    {
+     "name": "Simpocalypse Walter",
+     "level": 45,
+     "class": "Mage",
+     "race": "Undead",
+     "rank": "Guild Master",
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/225/66487521-avatar.jpg"
+    },
+    {
+     "name": "Buffalobill Tanner",
+     "level": 35,
+     "class": "Hunter",
+     "race": "Windshaper Skyborne",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/157/32708509-avatar.jpg"
+    },
+    {
+     "name": "Forgotten Istari",
+     "level": 31,
+     "class": "Mage",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/129/25546369-avatar.jpg"
+    },
+    {
+     "name": "Alastor Canaan",
+     "level": 28,
+     "class": "Priest",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6929/234/20018154-avatar.jpg"
+    },
+    {
+     "name": "Lindsy Graham",
+     "level": 23,
+     "class": "Warrior",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/53/20735541-avatar.jpg"
+    },
+    {
+     "name": "Sneakysneaky Lemonsneaky",
+     "level": 22,
+     "class": "Rogue",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/255/81537791-avatar.jpg"
+    },
+    {
+     "name": "Suzerain Scootcoot",
+     "level": 22,
+     "class": "Paladin",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/185/81537465-avatar.jpg"
+    },
+    {
+     "name": "Annatar Kriskringle",
+     "level": 21,
+     "class": "Paladin",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/202/99568330-avatar.jpg"
+    },
+    {
+     "name": "Cato Eureka",
+     "level": 21,
+     "class": "Shaman",
+     "race": "Orc",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6796/46/96523054-avatar.jpg"
+    },
+    {
+     "name": "Specialagent Alex",
+     "level": 21,
+     "class": "Priest",
+     "race": "Troll",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6794/83/96954963-avatar.jpg"
+    },
+    {
+     "name": "Charles Rottig",
+     "level": 20,
+     "class": "Rogue",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/100/100527204-avatar.jpg"
+    },
+    {
+     "name": "Ashleyriott Horde",
+     "level": 18,
+     "class": "Priest",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6796/230/94976230-avatar.jpg"
+    },
+    {
+     "name": "Stunning Browncow",
+     "level": 18,
+     "class": "Druid",
+     "race": "Tauren",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/51/79402035-avatar.jpg"
+    },
+    {
+     "name": "Thud Vetinari",
+     "level": 17,
+     "class": "Warrior",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/9/101484809-avatar.jpg"
+    },
+    {
+     "name": "Whatin Shamnation",
+     "level": 17,
+     "class": "Shaman",
+     "race": "Troll",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/0/78094080-avatar.jpg"
+    },
+    {
+     "name": "Acting Commissioner",
+     "level": 16,
+     "class": "Hunter",
+     "race": "Windshaper Skyborne",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6925/75/102829899-avatar.jpg"
+    },
+    {
+     "name": "Serowene Reaper",
+     "level": 16,
+     "class": "Warlock",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6797/63/8261439-avatar.jpg"
+    },
+    {
+     "name": "Hawk Swagger",
+     "level": 15,
+     "class": "Hunter",
+     "race": "Orc",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6921/117/86298229-avatar.jpg"
+    },
+    {
+     "name": "Herc Mulligan",
+     "level": 14,
+     "class": "Warrior",
+     "race": "Orc",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/83/67373395-avatar.jpg"
+    },
+    {
+     "name": "Mandos Escapee",
+     "level": 14,
+     "class": "Priest",
+     "race": "Undead",
+     "rank": 3,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6923/200/103958728-avatar.jpg"
+    },
+    {
+     "name": "Blahyblahy Disco",
+     "level": 12,
+     "class": "Priest",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6931/88/73363544-avatar.jpg"
+    },
+    {
+     "name": "Imogene Lekalk",
+     "level": 11,
+     "class": "Paladin",
+     "race": "Undead",
+     "rank": 2,
+     "portrait": "https://render.worldofwarcraft.com/forever-us/character/6929/66/76467522-avatar.jpg"
+    },
+    {
+     "name": "Pyrrha Secondhouse",
+     "level": 8,
+     "class": "Hunter",
+     "race": "Orc",
+     "rank": 3
+    },
+    {
+     "name": "Notsure Askjennifer",
+     "level": 7,
+     "class": "Priest",
+     "race": "Troll",
      "rank": 3
     }
    ]
