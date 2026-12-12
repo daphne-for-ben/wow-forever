@@ -143,8 +143,8 @@ def render_index(snapshots, portraits=None):
             break
 
     return f"""<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eastern Front — WoW Forever guild roster</title><link rel="stylesheet" href="style.css?v=5"><script src="theme.js?v=5"></script><link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#7a1f1f"></head><body>
-<div class="topbar"><nav class="crumbs"><span class="here">Eastern Front</span></nav><div class="themegroup"><span class="themelabel">Theme</span><div class="themeswitch" role="group" aria-label="Theme"><button data-settheme="light">Light</button><button data-settheme="dark">Dark</button><button data-settheme="horde">Horde</button><button data-settheme="barbie">Barbie</button></div></div></div>
+<title>Eastern Front — WoW Forever guild roster</title><link rel="stylesheet" href="style.css?v=6"><script src="theme.js?v=6"></script><link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#7a1f1f"></head><body>
+<div class="topbar"><nav class="crumbs"><span class="here">Eastern Front</span><span class="sep">·</span><a href="stats.html">Stat tracker</a></nav><div class="themegroup"><span class="themelabel">Theme</span><div class="themeswitch" role="group" aria-label="Theme"><button data-settheme="light">Light</button><button data-settheme="dark">Dark</button><button data-settheme="horde">Horde</button><button data-settheme="barbie">Barbie</button></div></div></div>
 <h1>Eastern Front</h1>
 <p class="muted">WoW Forever · Horde · US Normal · founded Nov 30, 2026 · {len(members)} members · last snapshot {fmt_date(newest["snapshot_date"])}</p>
 {card}

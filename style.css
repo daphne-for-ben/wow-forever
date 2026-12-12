@@ -115,3 +115,19 @@ th,td{padding:6px 5px}
 details.changes summary{font-size:14px}
 .gname{flex-basis:92px;font-size:12px}
 }
+
+/* stat tracker */
+.ctlrow{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0;align-items:center}
+.ctllabel{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.ctlrow button{font:inherit;font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--border);background:var(--cardbg);color:var(--text);cursor:pointer}
+.ctlrow button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.ctlrow button.player{opacity:.45}
+.ctlrow button.player.on{opacity:1;background:var(--cardbg);color:var(--text);border-color:var(--border);font-weight:400}
+.ctlrow .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.chartcard{padding:10px 6px}
+.chartcard svg{width:100%;height:auto;display:block}
+.axislabel{font-size:11px;fill:var(--muted)}
+.gridline{stroke:var(--border);stroke-width:1}
+.gridline.faint{opacity:.5}
+.zeroline{stroke:var(--muted);stroke-dasharray:3 3}
+.endlabel{font-size:12px;font-weight:700}
