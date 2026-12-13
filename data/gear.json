@@ -5,21 +5,21 @@
   {
    "stat": "Agility",
    "current": 90,
-   "with_ah": 98,
-   "with_bis": 123,
-   "pct": 73
+   "with_ah": 95,
+   "with_bis": 122,
+   "pct": 74
   },
   {
    "stat": "Strength",
    "current": 47,
-   "with_ah": 67,
-   "with_bis": 59,
-   "pct": 80
+   "with_ah": 63,
+   "with_bis": 58,
+   "pct": 81
   },
   {
    "stat": "Stamina",
    "current": 62,
-   "with_ah": 54,
+   "with_ah": 59,
    "with_bis": 75,
    "pct": 83
   },
@@ -33,49 +33,49 @@
   {
    "stat": "Spirit",
    "current": 51,
-   "with_ah": 42,
+   "with_ah": 47,
    "with_bis": 36,
    "pct": 100
   },
   {
    "stat": "Armor",
    "current": 619,
-   "with_ah": 637,
-   "with_bis": 709,
-   "pct": 87
+   "with_ah": 633,
+   "with_bis": 702,
+   "pct": 88
   },
   {
    "stat": "Attack Power",
    "current": 167,
-   "with_ah": 195,
-   "with_bis": 252,
-   "pct": 66
+   "with_ah": 188,
+   "with_bis": 250,
+   "pct": 67
   },
   {
    "stat": "Main Hand DPS",
    "current": 26.5,
-   "with_ah": 28.5,
-   "with_bis": 33.7,
+   "with_ah": 28.0,
+   "with_bis": 33.5,
    "pct": 79
   },
   {
    "stat": "Off Hand DPS",
    "current": 13.7,
-   "with_ah": 14.7,
-   "with_bis": 16.8,
+   "with_ah": 14.5,
+   "with_bis": 16.7,
    "pct": 82
   },
   {
    "stat": "Ranged DPS",
    "current": 21.7,
-   "with_ah": 22.3,
-   "with_bis": 24.1,
+   "with_ah": 22.1,
+   "with_bis": 24.0,
    "pct": 90
   },
   {
    "stat": "Health (est.)",
    "current": 910,
-   "with_ah": 830,
+   "with_ah": 880,
    "with_bis": 1040,
    "pct": 88
   }
@@ -103,12 +103,12 @@
     "amount": 3
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": -1
+    "amount": -2
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 1
    },
@@ -150,12 +150,12 @@
     "amount": -2
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": 6
+    "amount": 5
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 3
    },
@@ -182,7 +182,7 @@
     "amount": 3
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": -2
    },
@@ -216,7 +216,7 @@
   ],
   "Spirit": [
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
     "amount": -9
    },
@@ -248,14 +248,14 @@
     "amount": 2
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": -2
+    "amount": -8
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
-    "amount": 5
+    "amount": 4
    },
    {
     "item": "Gloves of the Fang",
@@ -300,12 +300,12 @@
     "amount": 1
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": 5
+    "amount": 3
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 4
    },
@@ -352,7 +352,7 @@
     "amount": 30
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": -20
    },
@@ -399,12 +399,12 @@
     "amount": 0.1
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": 0.4
+    "amount": 0.2
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.3
    },
@@ -461,12 +461,12 @@
     "amount": 0.0
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
-    "amount": 0.2
+    "amount": 0.1
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -523,12 +523,12 @@
     "amount": 0.2
    },
    {
-    "item": "Rigid Tunic of the Tiger",
+    "item": "Feral Harness of the Tiger",
     "slot": "Chest",
     "amount": -0.1
    },
    {
-    "item": "Dervish Bracers of the Tiger",
+    "item": "Superior Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -673,30 +673,30 @@
      "dmg": ""
     },
     "score": 10.0,
-    "price": 22299,
-    "qty": 2,
+    "price": 26837,
+    "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 22s"
+    "source": "Auction House \u00b7 2g 68s"
    },
    "value": {
-    "name": "Superior Shoulders of Agility",
+    "name": "Superior Shoulders of the Boar",
     "stats": {
-     "agi": 7,
-     "str": 0,
+     "agi": 0,
+     "str": 5,
      "sta": 0,
      "int": 0,
-     "spi": 0,
+     "spi": 5,
      "armor": 67,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 7.0,
-    "price": 9700,
-    "qty": 1,
-    "gain": 4.0,
-    "per_gold": 4.1
+    "score": 5.0,
+    "price": 3900,
+    "qty": 3,
+    "gain": 2.0,
+    "per_gold": 5.1
    }
   },
   {
@@ -737,7 +737,26 @@
     "bracket": 20,
     "kind": "Timesaver best"
    },
-   "value": null
+   "value": {
+    "name": "Pathfinder Cloak of the Tiger",
+    "stats": {
+     "agi": 3,
+     "str": 3,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 20,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 6.0,
+    "price": 10133,
+    "qty": 1,
+    "gain": 1.0,
+    "per_gold": 1.0
+   }
   },
   {
    "slot": "CHEST",
@@ -758,44 +777,44 @@
     "score": 7.0
    },
    "best": {
-    "name": "Rigid Tunic of the Tiger",
+    "name": "Feral Harness of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 6,
+     "agi": 5,
+     "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 87,
+     "armor": 81,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 12.0,
-    "price": 17953,
+    "score": 10.0,
+    "price": 14300,
     "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 79s"
+    "source": "Auction House \u00b7 1g 43s"
    },
    "value": {
-    "name": "Rigid Tunic of the Tiger",
+    "name": "Feral Harness of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 6,
+     "agi": 5,
+     "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 87,
+     "armor": 81,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 12.0,
-    "price": 17953,
+    "score": 10.0,
+    "price": 14300,
     "qty": 1,
-    "gain": 5.0,
-    "per_gold": 2.8
+    "gain": 3.0,
+    "per_gold": 2.1
    }
   },
   {
@@ -817,30 +836,10 @@
     "score": 2.6
    },
    "best": {
-    "name": "Dervish Bracers of the Tiger",
+    "name": "Superior Bracers of the Tiger",
     "stats": {
      "agi": 3,
      "str": 3,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 39,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 6.0,
-    "price": 8000,
-    "qty": 7,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 80s"
-   },
-   "value": {
-    "name": "Pathfinder Bracers of Agility",
-    "stats": {
-     "agi": 5,
-     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -850,11 +849,31 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 5087,
+    "score": 6.0,
+    "price": 9800,
     "qty": 4,
-    "gain": 2.4,
-    "per_gold": 4.7
+    "kind": "AH best",
+    "source": "Auction House \u00b7 98s"
+   },
+   "value": {
+    "name": "Superior Bracers of the Tiger",
+    "stats": {
+     "agi": 3,
+     "str": 3,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 38,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 6.0,
+    "price": 9800,
+    "qty": 4,
+    "gain": 3.4,
+    "per_gold": 3.5
    }
   },
   {
@@ -896,11 +915,11 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Wrangler's Gloves of Strength",
+    "name": "Superior Gloves of the Monkey",
     "stats": {
-     "agi": 0,
-     "str": 7,
-     "sta": 0,
+     "agi": 5,
+     "str": 0,
+     "sta": 5,
      "int": 0,
      "spi": 0,
      "armor": 55,
@@ -909,11 +928,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 7.0,
-    "price": 1449,
-    "qty": 3,
-    "gain": 3.1,
-    "per_gold": 21.4
+    "score": 6.5,
+    "price": 1300,
+    "qty": 4,
+    "gain": 2.6,
+    "per_gold": 20.0
    }
   },
   {
@@ -955,11 +974,11 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Dervish Belt of the Bear",
+    "name": "Dervish Belt of the Tiger",
     "stats": {
-     "agi": 0,
+     "agi": 5,
      "str": 5,
-     "sta": 5,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 50,
@@ -968,11 +987,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.5,
-    "price": 1499,
-    "qty": 3,
-    "gain": 1.3,
-    "per_gold": 8.7
+    "score": 10.0,
+    "price": 13999,
+    "qty": 4,
+    "gain": 4.8,
+    "per_gold": 3.4
    }
   },
   {
@@ -1054,10 +1073,10 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Superior Boots of the Tiger",
+    "name": "Superior Boots of Agility",
     "stats": {
-     "agi": 5,
-     "str": 5,
+     "agi": 7,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -1067,11 +1086,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 10.0,
-    "price": 18000,
+    "score": 7.0,
+    "price": 13800,
     "qty": 2,
-    "gain": 4.8,
-    "per_gold": 2.7
+    "gain": 1.8,
+    "per_gold": 1.3
    }
   },
   {
@@ -1107,17 +1126,17 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 119799,
-    "qty": 13,
+    "price": 80000,
+    "qty": 6,
     "kind": "AH best",
-    "source": "Auction House \u00b7 11g 97s"
+    "source": "Auction House \u00b7 8g 00s"
    },
    "value": {
-    "name": "Amber Hoop of Agility",
+    "name": "Heart Ring",
     "stats": {
-     "agi": 5,
+     "agi": 0,
      "str": 0,
-     "sta": 0,
+     "sta": 5,
      "int": 0,
      "spi": 0,
      "armor": 0,
@@ -1126,11 +1145,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 11135,
-    "qty": 1,
-    "gain": 5.0,
-    "per_gold": 4.5
+    "score": 1.5,
+    "price": 2400,
+    "qty": 32,
+    "gain": 1.5,
+    "per_gold": 6.2
    }
   },
   {
