@@ -5,21 +5,21 @@
   {
    "stat": "Agility",
    "current": 107,
-   "with_ah": 103,
-   "with_bis": 131,
+   "with_ah": 110,
+   "with_bis": 130,
    "pct": 82
   },
   {
    "stat": "Strength",
    "current": 67,
-   "with_ah": 85,
-   "with_bis": 63,
+   "with_ah": 84,
+   "with_bis": 67,
    "pct": 100
   },
   {
    "stat": "Stamina",
    "current": 71,
-   "with_ah": 68,
+   "with_ah": 64,
    "with_bis": 81,
    "pct": 88
   },
@@ -47,35 +47,35 @@
   {
    "stat": "Attack Power",
    "current": 208,
-   "with_ah": 222,
-   "with_bis": 268,
-   "pct": 78
+   "with_ah": 228,
+   "with_bis": 271,
+   "pct": 77
   },
   {
    "stat": "Main Hand DPS",
    "current": 31.0,
-   "with_ah": 34.3,
-   "with_bis": 37.5,
-   "pct": 83
+   "with_ah": 34.7,
+   "with_bis": 37.8,
+   "pct": 82
   },
   {
    "stat": "Off Hand DPS",
    "current": 15.2,
-   "with_ah": 15.7,
-   "with_bis": 17.3,
-   "pct": 88
+   "with_ah": 15.9,
+   "with_bis": 17.4,
+   "pct": 87
   },
   {
    "stat": "Ranged DPS",
    "current": 21.3,
-   "with_ah": 21.0,
-   "with_bis": 25.5,
-   "pct": 83
+   "with_ah": 21.5,
+   "with_bis": 25.4,
+   "pct": 84
   },
   {
    "stat": "Health (est.)",
    "current": 1086,
-   "with_ah": 1056,
+   "with_ah": 1016,
    "with_bis": 1186,
    "pct": 92
   }
@@ -93,12 +93,17 @@
     "amount": 2
    },
    {
+    "item": "Wrangler's Mantle of Agility",
+    "slot": "Shoulder",
+    "amount": 1
+   },
+   {
     "item": "Glowing Lizardscale Cloak",
     "slot": "Back",
     "amount": 3
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 4
    },
@@ -113,9 +118,9 @@
     "amount": 2
    },
    {
-    "item": "Jacinth Circle of Agility",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
-    "amount": 6
+    "amount": 4
    },
    {
     "item": "Beazel's Basher",
@@ -145,6 +150,11 @@
     "amount": -1
    },
    {
+    "item": "Jacinth Circle of the Tiger",
+    "slot": "Finger",
+    "amount": 4
+   },
+   {
     "item": "Beazel's Basher",
     "slot": "Main hand",
     "amount": 1
@@ -162,7 +172,7 @@
     "amount": 3
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": -2
    },
@@ -212,7 +222,7 @@
     "amount": 2
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 6
    },
@@ -249,12 +259,17 @@
     "amount": 2
    },
    {
+    "item": "Wrangler's Mantle of Agility",
+    "slot": "Shoulder",
+    "amount": 1
+   },
+   {
     "item": "Glowing Lizardscale Cloak",
     "slot": "Back",
     "amount": 1
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 4
    },
@@ -279,9 +294,9 @@
     "amount": 12
    },
    {
-    "item": "Jacinth Circle of Agility",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
-    "amount": 6
+    "amount": 8
    },
    {
     "item": "Beazel's Basher",
@@ -306,7 +321,7 @@
     "amount": 30
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": -20
    },
@@ -343,12 +358,17 @@
     "amount": 0.1
    },
    {
+    "item": "Wrangler's Mantle of Agility",
+    "slot": "Shoulder",
+    "amount": 0.1
+   },
+   {
     "item": "Glowing Lizardscale Cloak",
     "slot": "Back",
     "amount": 0.1
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 0.3
    },
@@ -373,9 +393,9 @@
     "amount": 0.9
    },
    {
-    "item": "Jacinth Circle of Agility",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
-    "amount": 0.4
+    "amount": 0.6
    },
    {
     "item": "Beazel's Basher",
@@ -400,12 +420,17 @@
     "amount": 0.1
    },
    {
+    "item": "Wrangler's Mantle of Agility",
+    "slot": "Shoulder",
+    "amount": 0.0
+   },
+   {
     "item": "Glowing Lizardscale Cloak",
     "slot": "Back",
     "amount": 0.0
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -430,9 +455,9 @@
     "amount": 0.4
    },
    {
-    "item": "Jacinth Circle of Agility",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
-    "amount": 0.2
+    "amount": 0.3
    },
    {
     "item": "Beazel's Basher",
@@ -457,12 +482,17 @@
     "amount": 0.1
    },
    {
+    "item": "Wrangler's Mantle of Agility",
+    "slot": "Shoulder",
+    "amount": 0.1
+   },
+   {
     "item": "Glowing Lizardscale Cloak",
     "slot": "Back",
     "amount": 0.2
    },
    {
-    "item": "Cutthroat's Armguards of Agility",
+    "item": "Scaled Leather Bracers of Agility",
     "slot": "Wrist",
     "amount": 0.3
    },
@@ -477,9 +507,9 @@
     "amount": 0.1
    },
    {
-    "item": "Jacinth Circle of Agility",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
-    "amount": 0.4
+    "amount": 0.3
    },
    {
     "item": "Beazel's Basher",
@@ -593,9 +623,9 @@
     "score": 7.0
    },
    "best": {
-    "name": "Dark Leather Shoulders",
+    "name": "Wrangler's Mantle of Agility",
     "stats": {
-     "agi": 7,
+     "agi": 8,
      "str": 0,
      "sta": 0,
      "int": 0,
@@ -606,11 +636,32 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 7.0,
-    "already": true,
-    "source": "nothing in today's sources beats what he has"
+    "score": 8.0,
+    "price": 156541,
+    "qty": 1,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 15g 65s"
    },
-   "value": null
+   "value": {
+    "name": "Wrangler's Mantle of Agility",
+    "stats": {
+     "agi": 8,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 68,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.0,
+    "price": 156541,
+    "qty": 1,
+    "gain": 1.0,
+    "per_gold": 0.1
+   }
   },
   {
    "slot": "BACK",
@@ -651,10 +702,10 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Scaled Cloak of Strength",
+    "name": "Banded Cloak of Agility",
     "stats": {
-     "agi": 0,
-     "str": 6,
+     "agi": 6,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -665,10 +716,10 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 1300,
+    "price": 4049,
     "qty": 1,
     "gain": 1.0,
-    "per_gold": 7.7
+    "per_gold": 2.5
    }
   },
   {
@@ -728,7 +779,7 @@
     "score": 2.6
    },
    "best": {
-    "name": "Cutthroat's Armguards of Agility",
+    "name": "Scaled Leather Bracers of Agility",
     "stats": {
      "agi": 6,
      "str": 0,
@@ -742,16 +793,16 @@
      "dmg": ""
     },
     "score": 6.0,
-    "price": 14298,
-    "qty": 2,
+    "price": 11229,
+    "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 42s"
+    "source": "Auction House \u00b7 1g 12s"
    },
    "value": {
-    "name": "Superior Bracers of Agility",
+    "name": "Superior Bracers of the Tiger",
     "stats": {
-     "agi": 5,
-     "str": 0,
+     "agi": 3,
+     "str": 3,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -761,11 +812,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 6500,
-    "qty": 3,
-    "gain": 2.4,
-    "per_gold": 3.7
+    "score": 6.0,
+    "price": 8500,
+    "qty": 1,
+    "gain": 3.4,
+    "per_gold": 4.0
    }
   },
   {
@@ -861,10 +912,10 @@
      "dmg": ""
     },
     "score": 7.9,
-    "price": 1365,
-    "qty": 14,
+    "price": 1500,
+    "qty": 16,
     "gain": 2.7,
-    "per_gold": 19.8
+    "per_gold": 18.0
    }
   },
   {
@@ -960,10 +1011,10 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 10700,
+    "price": 10000,
     "qty": 1,
     "gain": 2.8,
-    "per_gold": 2.6
+    "per_gold": 2.8
    }
   },
   {
@@ -985,10 +1036,10 @@
     "score": 0.0
    },
    "best": {
-    "name": "Jacinth Circle of Agility",
+    "name": "Jacinth Circle of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 0,
+     "agi": 4,
+     "str": 4,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -998,18 +1049,18 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 42299,
+    "score": 8.0,
+    "price": 19800,
     "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 4g 22s"
+    "source": "Auction House \u00b7 1g 98s"
    },
    "value": {
-    "name": "Jacinth Circle of the Beast",
+    "name": "Jacinth Circle of the Tiger",
     "stats": {
-     "agi": 2,
-     "str": 2,
-     "sta": 4,
+     "agi": 4,
+     "str": 4,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
@@ -1018,11 +1069,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.2,
-    "price": 10000,
+    "score": 8.0,
+    "price": 19800,
     "qty": 1,
-    "gain": 5.2,
-    "per_gold": 5.2
+    "gain": 8.0,
+    "per_gold": 4.0
    }
   },
   {
@@ -1058,10 +1109,10 @@
      "dmg": "32-60"
     },
     "score": 269.2,
-    "price": 39099,
-    "qty": 14,
+    "price": 20000,
+    "qty": 11,
     "kind": "AH best",
-    "source": "Auction House \u00b7 3g 90s"
+    "source": "Auction House \u00b7 2g 00s"
    },
    "value": {
     "name": "Beazel's Basher",
@@ -1078,10 +1129,10 @@
      "dmg": "32-60"
     },
     "score": 269.2,
-    "price": 39099,
-    "qty": 14,
+    "price": 20000,
+    "qty": 11,
     "gain": 35.4,
-    "per_gold": 9.1
+    "per_gold": 17.7
    }
   },
   {
