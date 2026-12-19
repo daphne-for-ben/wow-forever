@@ -1,27 +1,27 @@
 {
  "character": "Charles Rottig",
- "level": 24,
+ "level": 25,
  "summary": [
   {
    "stat": "Agility",
-   "current": 107,
-   "with_ah": 110,
-   "with_bis": 130,
-   "pct": 82
+   "current": 121,
+   "with_ah": 114,
+   "with_bis": 128,
+   "pct": 95
   },
   {
    "stat": "Strength",
-   "current": 67,
-   "with_ah": 84,
-   "with_bis": 67,
-   "pct": 100
+   "current": 66,
+   "with_ah": 94,
+   "with_bis": 78,
+   "pct": 85
   },
   {
    "stat": "Stamina",
-   "current": 71,
-   "with_ah": 64,
-   "with_bis": 81,
-   "pct": 88
+   "current": 84,
+   "with_ah": 75,
+   "with_bis": 82,
+   "pct": 100
   },
   {
    "stat": "Intellect",
@@ -32,80 +32,70 @@
   },
   {
    "stat": "Spirit",
-   "current": 41,
+   "current": 42,
    "with_ah": 43,
-   "with_bis": 39,
+   "with_bis": 35,
    "pct": 100
   },
   {
    "stat": "Armor",
-   "current": 661,
-   "with_ah": 680,
-   "with_bis": 743,
-   "pct": 89
+   "current": 775,
+   "with_ah": 806,
+   "with_bis": 786,
+   "pct": 99
   },
   {
    "stat": "Attack Power",
-   "current": 208,
-   "with_ah": 228,
-   "with_bis": 271,
-   "pct": 77
+   "current": 223,
+   "with_ah": 244,
+   "with_bis": 282,
+   "pct": 79
   },
   {
    "stat": "Main Hand DPS",
-   "current": 31.0,
-   "with_ah": 34.7,
-   "with_bis": 37.8,
-   "pct": 82
+   "current": 32.1,
+   "with_ah": 33.6,
+   "with_bis": 36.3,
+   "pct": 88
   },
   {
    "stat": "Off Hand DPS",
-   "current": 15.2,
-   "with_ah": 15.9,
-   "with_bis": 17.4,
-   "pct": 87
+   "current": 15.7,
+   "with_ah": 16.5,
+   "with_bis": 17.8,
+   "pct": 88
   },
   {
    "stat": "Ranged DPS",
-   "current": 21.3,
-   "with_ah": 21.5,
-   "with_bis": 25.4,
-   "pct": 84
+   "current": 25.9,
+   "with_ah": 25.4,
+   "with_bis": 26.4,
+   "pct": 98
   },
   {
    "stat": "Health (est.)",
-   "current": 1086,
-   "with_ah": 1016,
-   "with_bis": 1186,
-   "pct": 92
+   "current": 1298,
+   "with_ah": 1208,
+   "with_bis": 1278,
+   "pct": 100
   }
  ],
  "gap": {
   "Agility": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 8
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 2
    },
    {
-    "item": "Wrangler's Mantle of Agility",
+    "item": "Robust Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 1
+    "amount": -2
    },
    {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": 3
-   },
-   {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
-    "amount": 4
+    "amount": 2
    },
    {
     "item": "Belt of the Fang",
@@ -118,26 +108,26 @@
     "amount": 2
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 4
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": -2
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": 2
    }
   ],
   "Strength": [
    {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": -2
+    "item": "Robust Shoulders of the Tiger",
+    "slot": "Shoulder",
+    "amount": 5
+   },
+   {
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 2
+   },
+   {
+    "item": "Cutthroat's Armguards of the Tiger",
+    "slot": "Wrist",
+    "amount": 4
    },
    {
     "item": "Gloves of the Fang",
@@ -150,29 +140,24 @@
     "amount": -1
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 4
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": 1
    }
   ],
   "Stamina": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 10
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 3
    },
    {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -3
+   },
+   {
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
     "amount": -2
    },
@@ -190,39 +175,34 @@
     "item": "Footpads of the Fang",
     "slot": "Feet",
     "amount": 2
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": -1
    }
   ],
   "Intellect": [],
   "Spirit": [
    {
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -3
+   },
+   {
     "item": "Leggings of the Fang",
     "slot": "Legs",
     "amount": -4
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": 2
    }
   ],
   "Armor": [
    {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 76
-   },
-   {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
+    "item": "Robust Shoulders of the Tiger",
+    "slot": "Shoulder",
     "amount": 2
    },
    {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 5
+   },
+   {
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
     "amount": 6
    },
@@ -249,29 +229,24 @@
   ],
   "Attack Power": [
    {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 8
-   },
-   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 2
    },
    {
-    "item": "Wrangler's Mantle of Agility",
+    "item": "Robust Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 1
+    "amount": 3
    },
    {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": 1
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 2
    },
    {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
-    "amount": 4
+    "amount": 6
    },
    {
     "item": "Gloves of the Fang",
@@ -294,34 +269,24 @@
     "amount": 12
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 8
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": -1
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": 2
    }
   ],
   "Health (est.)": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 100
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 30
    },
    {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -30
+   },
+   {
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
     "amount": -20
    },
@@ -339,38 +304,28 @@
     "item": "Footpads of the Fang",
     "slot": "Feet",
     "amount": 20
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": -10
    }
   ],
   "Main Hand DPS": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 0.6
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Wrangler's Mantle of Agility",
+    "item": "Robust Shoulders of the Tiger",
     "slot": "Shoulder",
+    "amount": 0.2
+   },
+   {
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 0.1
    },
    {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": 0.1
-   },
-   {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
-    "amount": 0.3
+    "amount": 0.4
    },
    {
     "item": "Gloves of the Fang",
@@ -393,46 +348,31 @@
     "amount": 0.9
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.6
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": 2.1
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": 0.1
    }
   ],
   "Off Hand DPS": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 0.3
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Wrangler's Mantle of Agility",
+    "item": "Robust Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 0.0
-   },
-   {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": 0.0
-   },
-   {
-    "item": "Scaled Leather Bracers of Agility",
-    "slot": "Wrist",
     "amount": 0.1
+   },
+   {
+    "item": "Superior Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 0.1
+   },
+   {
+    "item": "Cutthroat's Armguards of the Tiger",
+    "slot": "Wrist",
+    "amount": 0.2
    },
    {
     "item": "Gloves of the Fang",
@@ -455,46 +395,26 @@
     "amount": 0.4
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.3
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": -0.0
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": 0.1
    }
   ],
   "Ranged DPS": [
-   {
-    "item": "Brawler's Leather Hood",
-    "slot": "Head",
-    "amount": 0.6
-   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Wrangler's Mantle of Agility",
+    "item": "Robust Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 0.1
+    "amount": -0.1
    },
    {
-    "item": "Glowing Lizardscale Cloak",
-    "slot": "Back",
-    "amount": 0.2
-   },
-   {
-    "item": "Scaled Leather Bracers of Agility",
+    "item": "Cutthroat's Armguards of the Tiger",
     "slot": "Wrist",
-    "amount": 0.3
+    "amount": 0.1
    },
    {
     "item": "Belt of the Fang",
@@ -507,19 +427,9 @@
     "amount": 0.1
    },
    {
-    "item": "Jacinth Circle of the Tiger",
+    "item": "Cobalt Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.3
-   },
-   {
-    "item": "Beazel's Basher",
-    "slot": "Main hand",
-    "amount": -0.1
-   },
-   {
-    "item": "Privateer Musket",
-    "slot": "Ranged",
-    "amount": 2.6
    }
   ]
  },
@@ -527,40 +437,38 @@
   {
    "slot": "HEAD",
    "have": {
-    "name": "(empty)",
+    "name": "Brawler's Leather Helm",
     "stats": {
-     "agi": 0,
+     "agi": 10,
      "str": 0,
-     "sta": 0,
+     "sta": 13,
      "int": 0,
      "spi": 0,
-     "armor": 0,
+     "armor": 84,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 0.0
+    "score": 13.9
    },
    "best": {
-    "name": "Brawler's Leather Hood",
+    "name": "Brawler's Leather Helm",
     "stats": {
-     "agi": 8,
+     "agi": 10,
      "str": 0,
-     "sta": 10,
+     "sta": 13,
      "int": 0,
      "spi": 0,
-     "armor": 76,
+     "armor": 84,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 11.0,
-    "source": "Crafted: Leatherworking \u00b7 Timesaver 20",
-    "req": 20,
-    "bracket": 20,
-    "kind": "Timesaver best"
+    "score": 13.9,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
    },
    "value": null
   },
@@ -623,63 +531,63 @@
     "score": 7.0
    },
    "best": {
-    "name": "Wrangler's Mantle of Agility",
+    "name": "Robust Shoulders of the Tiger",
     "stats": {
-     "agi": 8,
-     "str": 0,
+     "agi": 5,
+     "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 68,
+     "armor": 70,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 156541,
+    "score": 10.0,
+    "price": 22222,
     "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 15g 65s"
+    "source": "Auction House \u00b7 2g 22s"
    },
    "value": {
-    "name": "Wrangler's Mantle of Agility",
+    "name": "Robust Shoulders of the Tiger",
     "stats": {
-     "agi": 8,
-     "str": 0,
+     "agi": 5,
+     "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 68,
+     "armor": 70,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 156541,
+    "score": 10.0,
+    "price": 22222,
     "qty": 1,
-    "gain": 1.0,
-    "per_gold": 0.1
+    "gain": 3.0,
+    "per_gold": 1.4
    }
   },
   {
    "slot": "BACK",
    "have": {
-    "name": "Dark Leather Cloak",
+    "name": "Glowing Lizardscale Cloak",
     "stats": {
-     "agi": 3,
-     "str": 2,
+     "agi": 6,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 18,
+     "armor": 20,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0
+    "score": 6.0
    },
    "best": {
     "name": "Glowing Lizardscale Cloak",
@@ -699,28 +607,10 @@
     "source": "Wailing Caverns: Skum \u00b7 Timesaver 20",
     "req": 18,
     "bracket": 20,
-    "kind": "Timesaver best"
+    "kind": "Timesaver best",
+    "already": true
    },
-   "value": {
-    "name": "Banded Cloak of Agility",
-    "stats": {
-     "agi": 6,
-     "str": 0,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 21,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 6.0,
-    "price": 4049,
-    "qty": 1,
-    "gain": 1.0,
-    "per_gold": 2.5
-   }
+   "value": null
   },
   {
    "slot": "CHEST",
@@ -741,24 +631,45 @@
     "score": 12.9
    },
    "best": {
-    "name": "Brawler's Leather Armor",
+    "name": "Superior Tunic of the Tiger",
     "stats": {
      "agi": 7,
-     "str": 5,
-     "sta": 3,
+     "str": 7,
+     "sta": 0,
      "int": 0,
-     "spi": 3,
-     "armor": 85,
+     "spi": 0,
+     "armor": 90,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 12.9,
-    "already": true,
-    "source": "nothing in today's sources beats what he has"
+    "score": 14.0,
+    "price": 23298,
+    "qty": 1,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 2g 32s"
    },
-   "value": null
+   "value": {
+    "name": "Superior Tunic of the Tiger",
+    "stats": {
+     "agi": 7,
+     "str": 7,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 90,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 14.0,
+    "price": 23298,
+    "qty": 1,
+    "gain": 1.1,
+    "per_gold": 0.5
+   }
   },
   {
    "slot": "WRIST",
@@ -779,10 +690,10 @@
     "score": 2.6
    },
    "best": {
-    "name": "Scaled Leather Bracers of Agility",
+    "name": "Cutthroat's Armguards of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 0,
+     "agi": 4,
+     "str": 4,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -792,31 +703,31 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 11229,
+    "score": 8.0,
+    "price": 14499,
     "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 12s"
+    "source": "Auction House \u00b7 1g 44s"
    },
    "value": {
-    "name": "Superior Bracers of the Tiger",
+    "name": "Scaled Leather Bracers of the Boar",
     "stats": {
-     "agi": 3,
-     "str": 3,
+     "agi": 0,
+     "str": 4,
      "sta": 0,
      "int": 0,
-     "spi": 0,
-     "armor": 38,
+     "spi": 4,
+     "armor": 40,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 8500,
+    "score": 4.0,
+    "price": 2000,
     "qty": 1,
-    "gain": 3.4,
-    "per_gold": 4.0
+    "gain": 1.4,
+    "per_gold": 7.0
    }
   },
   {
@@ -898,24 +809,24 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Emblazoned Belt",
+    "name": "Scaled Leather Belt of the Tiger",
     "stats": {
-     "agi": 0,
-     "str": 7,
-     "sta": 3,
+     "agi": 5,
+     "str": 5,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 52,
+     "armor": 53,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 7.9,
-    "price": 1500,
-    "qty": 16,
-    "gain": 2.7,
-    "per_gold": 18.0
+    "score": 10.0,
+    "price": 13575,
+    "qty": 1,
+    "gain": 4.8,
+    "per_gold": 3.5
    }
   },
   {
@@ -997,24 +908,24 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Wrangler's Boots of the Tiger",
+    "name": "Pathfinder Footpads of Strength",
     "stats": {
-     "agi": 4,
-     "str": 4,
+     "agi": 0,
+     "str": 8,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 59,
+     "armor": 64,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 8.0,
-    "price": 10000,
+    "price": 5490,
     "qty": 1,
     "gain": 2.8,
-    "per_gold": 2.8
+    "per_gold": 5.1
    }
   },
   {
@@ -1036,7 +947,7 @@
     "score": 0.0
    },
    "best": {
-    "name": "Jacinth Circle of the Tiger",
+    "name": "Cobalt Ring of the Tiger",
     "stats": {
      "agi": 4,
      "str": 4,
@@ -1050,17 +961,17 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 19800,
-    "qty": 1,
+    "price": 26200,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 98s"
+    "source": "Auction House \u00b7 2g 62s"
    },
    "value": {
-    "name": "Jacinth Circle of the Tiger",
+    "name": "Cobalt Ring of the Bear",
     "stats": {
-     "agi": 4,
+     "agi": 0,
      "str": 4,
-     "sta": 0,
+     "sta": 4,
      "int": 0,
      "spi": 0,
      "armor": 0,
@@ -1069,11 +980,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 19800,
-    "qty": 1,
-    "gain": 8.0,
-    "per_gold": 4.0
+    "score": 5.2,
+    "price": 10000,
+    "qty": 3,
+    "gain": 5.2,
+    "per_gold": 5.2
    }
   },
   {
@@ -1095,45 +1006,24 @@
     "score": 233.8
    },
    "best": {
-    "name": "Beazel's Basher",
+    "name": "Butcher's Cleaver",
     "stats": {
-     "agi": 0,
-     "str": 6,
+     "agi": 2,
+     "str": 5,
      "sta": 0,
      "int": 0,
-     "spi": 2,
+     "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 18.4,
-     "speed": 2.5,
-     "dmg": "32-60"
+     "dps": 16.2,
+     "speed": 1.7,
+     "dmg": "19-36"
     },
-    "score": 269.2,
-    "price": 20000,
-    "qty": 11,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 2g 00s"
+    "score": 233.8,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
    },
-   "value": {
-    "name": "Beazel's Basher",
-    "stats": {
-     "agi": 0,
-     "str": 6,
-     "sta": 0,
-     "int": 0,
-     "spi": 2,
-     "armor": 0,
-     "ap": 0,
-     "dps": 18.4,
-     "speed": 2.5,
-     "dmg": "32-60"
-    },
-    "score": 269.2,
-    "price": 20000,
-    "qty": 11,
-    "gain": 35.4,
-    "per_gold": 17.7
-   }
+   "value": null
   },
   {
    "slot": "OFF_HAND",
@@ -1176,20 +1066,20 @@
   {
    "slot": "RANGED",
    "have": {
-    "name": "Compact Shotgun",
+    "name": "Privateer Musket",
     "stats": {
-     "agi": 0,
+     "agi": 2,
      "str": 0,
-     "sta": 1,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 5.3,
-     "speed": 2.0,
-     "dmg": "7-14"
+     "dps": 7.8,
+     "speed": 2.3,
+     "dmg": "12-24"
     },
-    "score": 74.5
+    "score": 111.2
    },
    "best": {
     "name": "Privateer Musket",
@@ -1209,7 +1099,8 @@
     "source": "Quest: The Guns of Northwatch \u00b7 Timesaver 20",
     "req": null,
     "bracket": 20,
-    "kind": "Timesaver best"
+    "kind": "Timesaver best",
+    "already": true
    },
    "value": null
   }
