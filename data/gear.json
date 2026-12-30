@@ -5,35 +5,35 @@
   {
    "stat": "Agility",
    "current": 121,
-   "with_ah": 114,
-   "with_bis": 128,
-   "pct": 95
+   "with_ah": 123,
+   "with_bis": 126,
+   "pct": 96
   },
   {
    "stat": "Strength",
    "current": 66,
-   "with_ah": 94,
-   "with_bis": 78,
-   "pct": 85
+   "with_ah": 89,
+   "with_bis": 82,
+   "pct": 80
   },
   {
    "stat": "Stamina",
    "current": 84,
-   "with_ah": 75,
+   "with_ah": 71,
    "with_bis": 82,
    "pct": 100
   },
   {
    "stat": "Intellect",
    "current": 23,
-   "with_ah": 23,
+   "with_ah": 27,
    "with_bis": 23,
    "pct": 100
   },
   {
    "stat": "Spirit",
    "current": 42,
-   "with_ah": 43,
+   "with_ah": 39,
    "with_bis": 35,
    "pct": 100
   },
@@ -41,41 +41,41 @@
    "stat": "Armor",
    "current": 775,
    "with_ah": 806,
-   "with_bis": 786,
-   "pct": 99
+   "with_bis": 788,
+   "pct": 98
   },
   {
    "stat": "Attack Power",
    "current": 223,
-   "with_ah": 244,
-   "with_bis": 282,
+   "with_ah": 248,
+   "with_bis": 284,
    "pct": 79
   },
   {
    "stat": "Main Hand DPS",
    "current": 32.1,
-   "with_ah": 33.6,
-   "with_bis": 36.3,
+   "with_ah": 33.9,
+   "with_bis": 36.5,
    "pct": 88
   },
   {
    "stat": "Off Hand DPS",
    "current": 15.7,
-   "with_ah": 16.5,
-   "with_bis": 17.8,
+   "with_ah": 16.6,
+   "with_bis": 17.9,
    "pct": 88
   },
   {
    "stat": "Ranged DPS",
    "current": 25.9,
-   "with_ah": 25.4,
-   "with_bis": 26.4,
-   "pct": 98
+   "with_ah": 26.0,
+   "with_bis": 26.2,
+   "pct": 99
   },
   {
    "stat": "Health (est.)",
    "current": 1298,
-   "with_ah": 1208,
+   "with_ah": 1168,
    "with_bis": 1278,
    "pct": 100
   }
@@ -88,12 +88,17 @@
     "amount": 2
    },
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": -2
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": -2
+   },
+   {
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 2
    },
@@ -108,24 +113,29 @@
     "amount": 2
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 4
    }
   ],
   "Strength": [
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": 5
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": 4
+   },
+   {
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": 2
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 4
    },
@@ -140,7 +150,7 @@
     "amount": -1
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 4
    }
@@ -152,12 +162,12 @@
     "amount": 3
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -3
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": -2
    },
@@ -180,7 +190,7 @@
   "Intellect": [],
   "Spirit": [
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -3
    },
@@ -192,17 +202,22 @@
   ],
   "Armor": [
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 2
+    "amount": 1
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": 1
+   },
+   {
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 5
+    "amount": 7
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 6
    },
@@ -234,17 +249,22 @@
     "amount": 2
    },
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": 3
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": 2
+   },
+   {
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": 2
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 6
    },
@@ -269,7 +289,7 @@
     "amount": 12
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 8
    }
@@ -281,12 +301,12 @@
     "amount": 30
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -30
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": -20
    },
@@ -313,17 +333,22 @@
     "amount": 0.1
    },
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": 0.2
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": 0.1
+   },
+   {
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": 0.1
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.4
    },
@@ -348,7 +373,7 @@
     "amount": 0.9
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 0.6
    }
@@ -360,17 +385,22 @@
     "amount": 0.1
    },
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": 0.1
    },
    {
-    "item": "Superior Tunic of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": 0.1
+   },
+   {
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": 0.1
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.2
    },
@@ -395,7 +425,7 @@
     "amount": 0.4
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 0.3
    }
@@ -407,12 +437,17 @@
     "amount": 0.1
    },
    {
-    "item": "Robust Shoulders of the Tiger",
+    "item": "Dervish Spaulders of the Tiger",
     "slot": "Shoulder",
     "amount": -0.1
    },
    {
-    "item": "Cutthroat's Armguards of the Tiger",
+    "item": "Phalanx Cloak of the Tiger",
+    "slot": "Back",
+    "amount": -0.1
+   },
+   {
+    "item": "Scaled Leather Bracers of the Tiger",
     "slot": "Wrist",
     "amount": 0.1
    },
@@ -427,7 +462,7 @@
     "amount": 0.1
    },
    {
-    "item": "Cobalt Ring of the Tiger",
+    "item": "Jacinth Circle of the Tiger",
     "slot": "Finger",
     "amount": 0.3
    }
@@ -531,44 +566,44 @@
     "score": 7.0
    },
    "best": {
-    "name": "Robust Shoulders of the Tiger",
+    "name": "Dervish Spaulders of the Tiger",
     "stats": {
      "agi": 5,
      "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 70,
+     "armor": 69,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 10.0,
-    "price": 22222,
-    "qty": 1,
+    "price": 20000,
+    "qty": 3,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 22s"
+    "source": "Auction House \u00b7 2g 00s"
    },
    "value": {
-    "name": "Robust Shoulders of the Tiger",
+    "name": "Dervish Spaulders of the Tiger",
     "stats": {
      "agi": 5,
      "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 70,
+     "armor": 69,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 10.0,
-    "price": 22222,
-    "qty": 1,
+    "price": 20000,
+    "qty": 3,
     "gain": 3.0,
-    "per_gold": 1.4
+    "per_gold": 1.5
    }
   },
   {
@@ -590,27 +625,45 @@
     "score": 6.0
    },
    "best": {
-    "name": "Glowing Lizardscale Cloak",
+    "name": "Phalanx Cloak of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 0,
+     "agi": 4,
+     "str": 4,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 20,
+     "armor": 21,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "source": "Wailing Caverns: Skum \u00b7 Timesaver 20",
-    "req": 18,
-    "bracket": 20,
-    "kind": "Timesaver best",
-    "already": true
+    "score": 8.0,
+    "price": 7100,
+    "qty": 2,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 71s"
    },
-   "value": null
+   "value": {
+    "name": "Phalanx Cloak of the Tiger",
+    "stats": {
+     "agi": 4,
+     "str": 4,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 21,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 8.0,
+    "price": 7100,
+    "qty": 2,
+    "gain": 2.0,
+    "per_gold": 2.8
+   }
   },
   {
    "slot": "CHEST",
@@ -631,44 +684,44 @@
     "score": 12.9
    },
    "best": {
-    "name": "Superior Tunic of the Tiger",
+    "name": "Wrangler's Wraps of the Tiger",
     "stats": {
      "agi": 7,
      "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 90,
+     "armor": 92,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 14.0,
-    "price": 23298,
+    "price": 31700,
     "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 32s"
+    "source": "Auction House \u00b7 3g 17s"
    },
    "value": {
-    "name": "Superior Tunic of the Tiger",
+    "name": "Wrangler's Wraps of the Tiger",
     "stats": {
      "agi": 7,
      "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 90,
+     "armor": 92,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 14.0,
-    "price": 23298,
+    "price": 31700,
     "qty": 1,
     "gain": 1.1,
-    "per_gold": 0.5
+    "per_gold": 0.3
    }
   },
   {
@@ -690,7 +743,7 @@
     "score": 2.6
    },
    "best": {
-    "name": "Cutthroat's Armguards of the Tiger",
+    "name": "Scaled Leather Bracers of the Tiger",
     "stats": {
      "agi": 4,
      "str": 4,
@@ -704,30 +757,30 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 14499,
-    "qty": 3,
+    "price": 18300,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 44s"
+    "source": "Auction House \u00b7 1g 83s"
    },
    "value": {
-    "name": "Scaled Leather Bracers of the Boar",
+    "name": "Scaled Leather Bracers of the Tiger",
     "stats": {
-     "agi": 0,
+     "agi": 4,
      "str": 4,
      "sta": 0,
      "int": 0,
-     "spi": 4,
+     "spi": 0,
      "armor": 40,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 4.0,
-    "price": 2000,
-    "qty": 1,
-    "gain": 1.4,
-    "per_gold": 7.0
+    "score": 8.0,
+    "price": 18300,
+    "qty": 2,
+    "gain": 5.4,
+    "per_gold": 3.0
    }
   },
   {
@@ -809,10 +862,10 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Scaled Leather Belt of the Tiger",
+    "name": "Scaled Leather Belt of Strength",
     "stats": {
-     "agi": 5,
-     "str": 5,
+     "agi": 0,
+     "str": 8,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -822,11 +875,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 10.0,
-    "price": 13575,
-    "qty": 1,
-    "gain": 4.8,
-    "per_gold": 3.5
+    "score": 8.0,
+    "price": 6000,
+    "qty": 4,
+    "gain": 2.8,
+    "per_gold": 4.7
    }
   },
   {
@@ -908,24 +961,24 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Pathfinder Footpads of Strength",
+    "name": "Dervish Boots of Agility",
     "stats": {
-     "agi": 0,
-     "str": 8,
+     "agi": 8,
+     "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 64,
+     "armor": 62,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 8.0,
-    "price": 5490,
-    "qty": 1,
+    "price": 11000,
+    "qty": 4,
     "gain": 2.8,
-    "per_gold": 5.1
+    "per_gold": 2.5
    }
   },
   {
@@ -947,7 +1000,7 @@
     "score": 0.0
    },
    "best": {
-    "name": "Cobalt Ring of the Tiger",
+    "name": "Jacinth Circle of the Tiger",
     "stats": {
      "agi": 4,
      "str": 4,
@@ -961,18 +1014,18 @@
      "dmg": ""
     },
     "score": 8.0,
-    "price": 26200,
-    "qty": 2,
+    "price": 15202,
+    "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 62s"
+    "source": "Auction House \u00b7 1g 52s"
    },
    "value": {
-    "name": "Cobalt Ring of the Bear",
+    "name": "Jacinth Circle of the Falcon",
     "stats": {
-     "agi": 0,
-     "str": 4,
-     "sta": 4,
-     "int": 0,
+     "agi": 4,
+     "str": 0,
+     "sta": 0,
+     "int": 4,
      "spi": 0,
      "armor": 0,
      "ap": 0,
@@ -980,11 +1033,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.2,
-    "price": 10000,
-    "qty": 3,
-    "gain": 5.2,
-    "per_gold": 5.2
+    "score": 4.0,
+    "price": 4094,
+    "qty": 1,
+    "gain": 4.0,
+    "per_gold": 9.8
    }
   },
   {
