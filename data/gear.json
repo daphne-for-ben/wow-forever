@@ -1,142 +1,142 @@
 {
  "character": "Charles Rottig",
- "level": 26,
+ "level": 28,
  "summary": [
   {
    "stat": "Agility",
-   "current": 123,
-   "with_ah": 108,
-   "with_bis": 139,
-   "pct": 88
+   "current": 129,
+   "with_ah": 119,
+   "with_bis": 127,
+   "pct": 100
   },
   {
    "stat": "Strength",
-   "current": 67,
-   "with_ah": 100,
-   "with_bis": 72,
-   "pct": 93
+   "current": 59,
+   "with_ah": 87,
+   "with_bis": 86,
+   "pct": 69
   },
   {
    "stat": "Stamina",
-   "current": 85,
-   "with_ah": 88,
-   "with_bis": 86,
-   "pct": 99
+   "current": 93,
+   "with_ah": 70,
+   "with_bis": 77,
+   "pct": 100
   },
   {
    "stat": "Intellect",
    "current": 23,
-   "with_ah": 23,
+   "with_ah": 28,
    "with_bis": 23,
    "pct": 100
   },
   {
    "stat": "Spirit",
-   "current": 42,
-   "with_ah": 42,
-   "with_bis": 38,
+   "current": 43,
+   "with_ah": 36,
+   "with_bis": 36,
    "pct": 100
   },
   {
    "stat": "Armor",
-   "current": 779,
-   "with_ah": 812,
-   "with_bis": 795,
-   "pct": 98
+   "current": 819,
+   "with_ah": 838,
+   "with_bis": 817,
+   "pct": 100
   },
   {
    "stat": "Attack Power",
-   "current": 228,
-   "with_ah": 246,
-   "with_bis": 289,
-   "pct": 79
+   "current": 268,
+   "with_ah": 304,
+   "with_bis": 323,
+   "pct": 83
   },
   {
    "stat": "Main Hand DPS",
-   "current": 32.5,
-   "with_ah": 33.6,
-   "with_bis": 36.6,
-   "pct": 89
+   "current": 39.5,
+   "with_ah": 42.1,
+   "with_bis": 43.5,
+   "pct": 91
   },
   {
    "stat": "Off Hand DPS",
-   "current": 15.9,
-   "with_ah": 16.5,
-   "with_bis": 18.1,
-   "pct": 88
+   "current": 18.4,
+   "with_ah": 19.7,
+   "with_bis": 20.4,
+   "pct": 90
   },
   {
    "stat": "Ranged DPS",
-   "current": 26.2,
-   "with_ah": 25.2,
-   "with_bis": 27.4,
-   "pct": 96
+   "current": 35.4,
+   "with_ah": 34.7,
+   "with_bis": 35.3,
+   "pct": 100
   },
   {
    "stat": "Health (est.)",
-   "current": 1331,
-   "with_ah": 1361,
-   "with_bis": 1341,
-   "pct": 99
+   "current": 1490,
+   "with_ah": 1260,
+   "with_bis": 1330,
+   "pct": 100
   }
  ],
  "gap": {
   "Agility": [
+   {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": -2
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 2
    },
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 4
-   },
-   {
-    "item": "Infiltrator Cloak of the Tiger",
-    "slot": "Back",
-    "amount": -2
-   },
-   {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
-    "amount": 2
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
     "amount": -1
+   },
+   {
+    "item": "Marauder's Cloak of Strength",
+    "slot": "Back",
+    "amount": -6
+   },
+   {
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 2
    },
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 2
+    "amount": -2
    },
    {
-    "item": "Cobalt Ring of Agility",
+    "item": "Tundra Ring of the Tiger",
     "slot": "Finger",
-    "amount": 6
-   },
-   {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": 3
+    "amount": 5
    }
   ],
   "Strength": [
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": 8
+   },
+   {
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 5
+    "amount": 6
    },
    {
-    "item": "Infiltrator Cloak of the Tiger",
+    "item": "Marauder's Cloak of Strength",
     "slot": "Back",
-    "amount": 4
+    "amount": 7
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 4
    },
    {
@@ -150,40 +150,40 @@
     "amount": -1
    },
    {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": -5
+    "item": "Tundra Ring of the Tiger",
+    "slot": "Finger",
+    "amount": 5
    }
   ],
   "Stamina": [
+   {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": -13
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 3
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
-    "amount": -2
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -3
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
     "amount": -3
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
-    "amount": 1
-   },
-   {
-    "item": "Footpads of the Fang",
-    "slot": "Feet",
-    "amount": 2
    }
   ],
   "Intellect": [],
   "Spirit": [
+   {
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -3
+   },
    {
     "item": "Leggings of the Fang",
     "slot": "Legs",
@@ -192,29 +192,29 @@
   ],
   "Armor": [
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": -5
+   },
+   {
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 10
-   },
-   {
-    "item": "Infiltrator Cloak of the Tiger",
-    "slot": "Back",
-    "amount": 2
-   },
-   {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
     "amount": 6
+   },
+   {
+    "item": "Marauder's Cloak of Strength",
+    "slot": "Back",
+    "amount": 3
+   },
+   {
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": 13
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
     "amount": -9
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
-    "amount": 3
    },
    {
     "item": "Leggings of the Fang",
@@ -224,39 +224,39 @@
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 8
+    "amount": -6
    }
   ],
   "Attack Power": [
+   {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": 6
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 2
    },
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 9
+    "amount": 5
    },
    {
-    "item": "Infiltrator Cloak of the Tiger",
+    "item": "Marauder's Cloak of Strength",
     "slot": "Back",
-    "amount": 2
+    "amount": 1
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 6
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
     "amount": 8
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
-    "amount": 9
    },
    {
     "item": "Leggings of the Fang",
@@ -266,75 +266,65 @@
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 12
+    "amount": 8
    },
    {
-    "item": "Cobalt Ring of Agility",
+    "item": "Tundra Ring of the Tiger",
     "slot": "Finger",
-    "amount": 6
-   },
-   {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": -2
+    "amount": 10
    }
   ],
   "Health (est.)": [
+   {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": -130
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 30
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
-    "amount": -20
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
+    "amount": -30
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
     "amount": -30
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
-    "amount": 10
-   },
-   {
-    "item": "Footpads of the Fang",
-    "slot": "Feet",
-    "amount": 20
    }
   ],
   "Main Hand DPS": [
    {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": 0.4
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 0.6
+    "amount": 0.4
    },
    {
-    "item": "Infiltrator Cloak of the Tiger",
+    "item": "Marauder's Cloak of Strength",
     "slot": "Back",
     "amount": 0.1
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 0.4
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
-    "amount": 0.6
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
     "amount": 0.6
    },
    {
@@ -345,48 +335,43 @@
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 0.9
+    "amount": 0.6
    },
    {
-    "item": "Cobalt Ring of Agility",
+    "item": "Tundra Ring of the Tiger",
     "slot": "Finger",
-    "amount": 0.4
-   },
-   {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": -0.3
+    "amount": 0.7
    }
   ],
   "Off Hand DPS": [
    {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": 0.2
+   },
+   {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 0.3
+    "amount": 0.2
    },
    {
-    "item": "Infiltrator Cloak of the Tiger",
+    "item": "Marauder's Cloak of Strength",
     "slot": "Back",
-    "amount": 0.1
+    "amount": 0.0
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 0.2
    },
    {
     "item": "Gloves of the Fang",
     "slot": "Hands",
-    "amount": 0.3
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
     "amount": 0.3
    },
    {
@@ -397,59 +382,49 @@
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 0.4
+    "amount": 0.3
    },
    {
-    "item": "Cobalt Ring of Agility",
+    "item": "Tundra Ring of the Tiger",
     "slot": "Finger",
-    "amount": 0.2
-   },
-   {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": -0.1
+    "amount": 0.4
    }
   ],
   "Ranged DPS": [
+   {
+    "item": "Scaled Leather Headband of the Tiger",
+    "slot": "Head",
+    "amount": -0.1
+   },
    {
     "item": "Erudite's Amulet",
     "slot": "Neck",
     "amount": 0.1
    },
    {
-    "item": "Forest Tracker Epaulets",
+    "item": "Infiltrator Shoulders of the Tiger",
     "slot": "Shoulder",
-    "amount": 0.3
+    "amount": -0.1
    },
    {
-    "item": "Infiltrator Cloak of the Tiger",
+    "item": "Marauder's Cloak of Strength",
     "slot": "Back",
-    "amount": -0.1
+    "amount": -0.4
    },
    {
-    "item": "Scaled Leather Bracers of the Tiger",
-    "slot": "Wrist",
+    "item": "Scaled Leather Tunic of the Tiger",
+    "slot": "Chest",
     "amount": 0.1
-   },
-   {
-    "item": "Belt of the Fang",
-    "slot": "Waist",
-    "amount": -0.1
    },
    {
     "item": "Footpads of the Fang",
     "slot": "Feet",
-    "amount": 0.1
+    "amount": -0.1
    },
    {
-    "item": "Cobalt Ring of Agility",
+    "item": "Tundra Ring of the Tiger",
     "slot": "Finger",
     "amount": 0.4
-   },
-   {
-    "item": "Leaden Mace of Agility",
-    "slot": "Main hand",
-    "amount": 0.2
    }
   ]
  },
@@ -473,24 +448,45 @@
     "score": 13.9
    },
    "best": {
-    "name": "Brawler's Leather Helm",
+    "name": "Scaled Leather Headband of the Tiger",
     "stats": {
-     "agi": 10,
-     "str": 0,
-     "sta": 13,
+     "agi": 8,
+     "str": 8,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 84,
+     "armor": 79,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 13.9,
-    "already": true,
-    "source": "nothing in today's sources beats what he has"
+    "score": 16.0,
+    "price": 49999,
+    "qty": 3,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 4g 99s"
    },
-   "value": null
+   "value": {
+    "name": "Scaled Leather Headband of the Tiger",
+    "stats": {
+     "agi": 8,
+     "str": 8,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 79,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 16.0,
+    "price": 49999,
+    "qty": 3,
+    "gain": 2.1,
+    "per_gold": 0.4
+   }
   },
   {
    "slot": "NECK",
@@ -551,44 +547,44 @@
     "score": 7.0
    },
    "best": {
-    "name": "Forest Tracker Epaulets",
+    "name": "Infiltrator Shoulders of the Tiger",
     "stats": {
-     "agi": 11,
-     "str": 5,
+     "agi": 6,
+     "str": 6,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 78,
+     "armor": 74,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 16.0,
-    "price": 82500,
-    "qty": 8,
+    "score": 12.0,
+    "price": 29500,
+    "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 8g 25s"
+    "source": "Auction House \u00b7 2g 95s"
    },
    "value": {
-    "name": "Pathfinder Shoulder Pads of Strength",
+    "name": "Infiltrator Shoulders of the Tiger",
     "stats": {
-     "agi": 0,
-     "str": 9,
+     "agi": 6,
+     "str": 6,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 71,
+     "armor": 74,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 9.0,
-    "price": 9990,
-    "qty": 2,
-    "gain": 2.0,
-    "per_gold": 2.0
+    "score": 12.0,
+    "price": 29500,
+    "qty": 1,
+    "gain": 5.0,
+    "per_gold": 1.7
    }
   },
   {
@@ -610,44 +606,44 @@
     "score": 6.0
    },
    "best": {
-    "name": "Infiltrator Cloak of the Tiger",
+    "name": "Marauder's Cloak of Strength",
     "stats": {
-     "agi": 4,
-     "str": 4,
+     "agi": 0,
+     "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 22,
+     "armor": 23,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 13400,
-    "qty": 3,
+    "score": 7.0,
+    "price": 2713,
+    "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 1g 34s"
+    "source": "Auction House \u00b7 27s"
    },
    "value": {
-    "name": "Infiltrator Cloak of the Tiger",
+    "name": "Marauder's Cloak of Strength",
     "stats": {
-     "agi": 4,
-     "str": 4,
+     "agi": 0,
+     "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 22,
+     "armor": 23,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 8.0,
-    "price": 13400,
-    "qty": 3,
-    "gain": 2.0,
-    "per_gold": 1.5
+    "score": 7.0,
+    "price": 2713,
+    "qty": 1,
+    "gain": 1.0,
+    "per_gold": 3.7
    }
   },
   {
@@ -669,83 +665,83 @@
     "score": 12.9
    },
    "best": {
-    "name": "Brawler's Leather Armor",
+    "name": "Scaled Leather Tunic of the Tiger",
     "stats": {
-     "agi": 7,
-     "str": 5,
-     "sta": 3,
+     "agi": 9,
+     "str": 9,
+     "sta": 0,
      "int": 0,
-     "spi": 3,
-     "armor": 85,
+     "spi": 0,
+     "armor": 98,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 12.9,
-    "already": true,
-    "source": "nothing in today's sources beats what he has"
+    "score": 18.0,
+    "price": 20000,
+    "qty": 1,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 2g 00s"
    },
-   "value": null
+   "value": {
+    "name": "Scaled Leather Tunic of the Tiger",
+    "stats": {
+     "agi": 9,
+     "str": 9,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 98,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 18.0,
+    "price": 20000,
+    "qty": 1,
+    "gain": 5.1,
+    "per_gold": 2.5
+   }
   },
   {
    "slot": "WRIST",
    "have": {
-    "name": "Rigid Bracelets of the Monkey",
-    "stats": {
-     "agi": 2,
-     "str": 0,
-     "sta": 2,
-     "int": 0,
-     "spi": 0,
-     "armor": 34,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 2.6
-   },
-   "best": {
-    "name": "Scaled Leather Bracers of the Tiger",
-    "stats": {
-     "agi": 4,
-     "str": 4,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 40,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 8.0,
-    "price": 17539,
-    "qty": 3,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 1g 75s"
-   },
-   "value": {
-    "name": "Infiltrator Bracers of Strength",
+    "name": "Cultist's Armguards",
     "stats": {
      "agi": 0,
-     "str": 6,
-     "sta": 0,
+     "str": 0,
+     "sta": 7,
      "int": 0,
      "spi": 0,
-     "armor": 42,
-     "ap": 0,
+     "armor": 44,
+     "ap": 10,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 6.0,
-    "price": 1635,
-    "qty": 1,
-    "gain": 3.4,
-    "per_gold": 20.8
-   }
+    "score": 12.1
+   },
+   "best": {
+    "name": "Cultist's Armguards",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 7,
+     "int": 0,
+     "spi": 0,
+     "armor": 44,
+     "ap": 10,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 12.1,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
+   },
+   "value": null
   },
   {
    "slot": "HANDS",
@@ -785,66 +781,64 @@
     "bracket": 20,
     "kind": "Timesaver best"
    },
-   "value": null
+   "value": {
+    "name": "Ursol'lok's Paws",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 6,
+     "int": 0,
+     "spi": 0,
+     "armor": 61,
+     "ap": 18,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 19.8,
+    "price": 27650,
+    "qty": 1,
+    "gain": 6.9,
+    "per_gold": 2.5
+   }
   },
   {
    "slot": "WAIST",
    "have": {
-    "name": "Bristlebark Belt",
+    "name": "Deftkin Belt",
     "stats": {
      "agi": 4,
      "str": 0,
-     "sta": 4,
+     "sta": 3,
      "int": 0,
      "spi": 0,
-     "armor": 46,
-     "ap": 0,
+     "armor": 50,
+     "ap": 12,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.2
+    "score": 16.9
    },
    "best": {
-    "name": "Belt of the Fang",
+    "name": "Deftkin Belt",
     "stats": {
-     "agi": 3,
+     "agi": 4,
      "str": 0,
-     "sta": 5,
+     "sta": 3,
      "int": 0,
      "spi": 0,
-     "armor": 49,
-     "ap": 10,
+     "armor": 50,
+     "ap": 12,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 14.5,
-    "source": "Wailing Caverns: Lady Anacondra \u00b7 Timesaver 20",
-    "req": 16,
-    "bracket": 20,
-    "kind": "Timesaver best"
+    "score": 16.9,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
    },
-   "value": {
-    "name": "Cutthroat's Belt of the Bear",
-    "stats": {
-     "agi": 0,
-     "str": 6,
-     "sta": 6,
-     "int": 0,
-     "spi": 0,
-     "armor": 54,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 7.8,
-    "price": 7100,
-    "qty": 1,
-    "gain": 2.6,
-    "per_gold": 3.7
-   }
+   "value": null
   },
   {
    "slot": "LEGS",
@@ -884,25 +878,44 @@
     "bracket": 20,
     "kind": "Timesaver best"
    },
-   "value": null
-  },
-  {
-   "slot": "FEET",
-   "have": {
-    "name": "Dark Leather Boots",
+   "value": {
+    "name": "Scaled Leather Leggings of the Tiger",
     "stats": {
-     "agi": 4,
-     "str": 0,
-     "sta": 4,
+     "agi": 9,
+     "str": 9,
+     "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 53,
+     "armor": 86,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.2
+    "score": 18.0,
+    "price": 17385,
+    "qty": 1,
+    "gain": 1.8,
+    "per_gold": 1.0
+   }
+  },
+  {
+   "slot": "FEET",
+   "have": {
+    "name": "Warsong Boots",
+    "stats": {
+     "agi": 8,
+     "str": 0,
+     "sta": 6,
+     "int": 0,
+     "spi": 0,
+     "armor": 67,
+     "ap": 0,
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
+    },
+    "score": 9.8
    },
    "best": {
     "name": "Footpads of the Fang",
@@ -939,10 +952,10 @@
      "dmg": ""
     },
     "score": 12.0,
-    "price": 15000,
+    "price": 20800,
     "qty": 1,
-    "gain": 6.8,
-    "per_gold": 4.5
+    "gain": 2.2,
+    "per_gold": 1.1
    }
   },
   {
@@ -964,109 +977,88 @@
     "score": 0.0
    },
    "best": {
-    "name": "Cobalt Ring of Agility",
+    "name": "Tundra Ring of the Tiger",
     "stats": {
-     "agi": 6,
-     "str": 0,
-     "sta": 0,
-     "int": 0,
-     "spi": 0,
-     "armor": 0,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 6.0,
-    "price": 22599,
-    "qty": 2,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 2g 25s"
-   },
-   "value": {
-    "name": "Jacinth Circle of the Bear",
-    "stats": {
-     "agi": 0,
-     "str": 4,
-     "sta": 4,
-     "int": 0,
-     "spi": 0,
-     "armor": 0,
-     "ap": 0,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 5.2,
-    "price": 12375,
-    "qty": 1,
-    "gain": 5.2,
-    "per_gold": 4.2
-   }
-  },
-  {
-   "slot": "MAIN_HAND",
-   "have": {
-    "name": "Butcher's Cleaver",
-    "stats": {
-     "agi": 2,
+     "agi": 5,
      "str": 5,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 16.2,
-     "speed": 1.7,
-     "dmg": "19-36"
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
     },
-    "score": 233.8
+    "score": 10.0,
+    "price": 54000,
+    "qty": 1,
+    "kind": "AH best",
+    "source": "Auction House \u00b7 5g 40s"
    },
-   "best": {
-    "name": "Leaden Mace of Agility",
+   "value": {
+    "name": "Tundra Ring of the Falcon",
     "stats": {
      "agi": 5,
      "str": 0,
      "sta": 0,
-     "int": 0,
+     "int": 5,
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 16.0,
-     "speed": 2.9,
-     "dmg": "32-61"
+     "dps": 0.0,
+     "speed": 0.0,
+     "dmg": ""
     },
-    "score": 237.8,
-    "price": 11000,
-    "qty": 3,
-    "kind": "AH best",
-    "source": "Auction House \u00b7 1g 10s"
-   },
-   "value": {
-    "name": "Leaden Mace of the Bear",
+    "score": 5.0,
+    "price": 9896,
+    "qty": 1,
+    "gain": 5.0,
+    "per_gold": 5.1
+   }
+  },
+  {
+   "slot": "MAIN_HAND",
+   "have": {
+    "name": "Outlaw Sabre",
     "stats": {
      "agi": 0,
-     "str": 3,
-     "sta": 3,
+     "str": 0,
+     "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
-     "ap": 0,
-     "dps": 16.0,
-     "speed": 2.9,
-     "dmg": "32-61"
+     "ap": 16,
+     "dps": 20.4,
+     "speed": 2.7,
+     "dmg": "38-72"
     },
-    "score": 236.7,
-    "price": 5092,
-    "qty": 2,
-    "gain": 2.9,
-    "per_gold": 5.7
-   }
+    "score": 308.8
+   },
+   "best": {
+    "name": "Outlaw Sabre",
+    "stats": {
+     "agi": 0,
+     "str": 0,
+     "sta": 0,
+     "int": 0,
+     "spi": 0,
+     "armor": 0,
+     "ap": 16,
+     "dps": 20.4,
+     "speed": 2.7,
+     "dmg": "38-72"
+    },
+    "score": 308.8,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
+   },
+   "value": null
   },
   {
    "slot": "OFF_HAND",
    "have": {
-    "name": "Stinging Viper",
+    "name": "Bite of Serra'kis",
     "stats": {
      "agi": 0,
      "str": 0,
@@ -1075,14 +1067,14 @@
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 15.5,
-     "speed": 2.8,
-     "dmg": "30-57"
+     "dps": 17.7,
+     "speed": 1.3,
+     "dmg": "16-30"
     },
-    "score": 217.0
+    "score": 247.8
    },
    "best": {
-    "name": "Stinging Viper",
+    "name": "Bite of Serra'kis",
     "stats": {
      "agi": 0,
      "str": 0,
@@ -1091,11 +1083,11 @@
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 15.5,
-     "speed": 2.8,
-     "dmg": "30-57"
+     "dps": 17.7,
+     "speed": 1.3,
+     "dmg": "16-30"
     },
-    "score": 217.0,
+    "score": 247.8,
     "already": true,
     "source": "nothing in today's sources beats what he has"
    },
@@ -1104,41 +1096,38 @@
   {
    "slot": "RANGED",
    "have": {
-    "name": "Privateer Musket",
+    "name": "Naga Heartpiercer",
     "stats": {
-     "agi": 2,
+     "agi": 0,
      "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 7.8,
-     "speed": 2.3,
-     "dmg": "12-24"
+     "dps": 13.3,
+     "speed": 2.4,
+     "dmg": "22-42"
     },
-    "score": 111.2
+    "score": 186.2
    },
    "best": {
-    "name": "Privateer Musket",
+    "name": "Naga Heartpiercer",
     "stats": {
-     "agi": 2,
+     "agi": 0,
      "str": 0,
      "sta": 0,
      "int": 0,
      "spi": 0,
      "armor": 0,
      "ap": 0,
-     "dps": 7.8,
-     "speed": 2.3,
-     "dmg": "12-24"
+     "dps": 13.3,
+     "speed": 2.4,
+     "dmg": "22-42"
     },
-    "score": 111.2,
-    "source": "Quest: The Guns of Northwatch \u00b7 Timesaver 20",
-    "req": null,
-    "bracket": 20,
-    "kind": "Timesaver best",
-    "already": true
+    "score": 186.2,
+    "already": true,
+    "source": "nothing in today's sources beats what he has"
    },
    "value": null
   }
