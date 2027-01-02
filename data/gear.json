@@ -5,28 +5,28 @@
   {
    "stat": "Agility",
    "current": 129,
-   "with_ah": 119,
-   "with_bis": 127,
+   "with_ah": 115,
+   "with_bis": 126,
    "pct": 100
   },
   {
    "stat": "Strength",
    "current": 59,
-   "with_ah": 87,
-   "with_bis": 86,
+   "with_ah": 95,
+   "with_bis": 85,
    "pct": 69
   },
   {
    "stat": "Stamina",
    "current": 93,
-   "with_ah": 70,
+   "with_ah": 67,
    "with_bis": 77,
    "pct": 100
   },
   {
    "stat": "Intellect",
    "current": 23,
-   "with_ah": 28,
+   "with_ah": 23,
    "with_bis": 23,
    "pct": 100
   },
@@ -40,42 +40,42 @@
   {
    "stat": "Armor",
    "current": 819,
-   "with_ah": 838,
-   "with_bis": 817,
+   "with_ah": 836,
+   "with_bis": 812,
    "pct": 100
   },
   {
    "stat": "Attack Power",
    "current": 268,
-   "with_ah": 304,
-   "with_bis": 323,
+   "with_ah": 290,
+   "with_bis": 321,
    "pct": 83
   },
   {
    "stat": "Main Hand DPS",
    "current": 39.5,
-   "with_ah": 42.1,
-   "with_bis": 43.5,
+   "with_ah": 41.1,
+   "with_bis": 43.3,
    "pct": 91
   },
   {
    "stat": "Off Hand DPS",
    "current": 18.4,
-   "with_ah": 19.7,
-   "with_bis": 20.4,
-   "pct": 90
+   "with_ah": 19.2,
+   "with_bis": 20.3,
+   "pct": 91
   },
   {
    "stat": "Ranged DPS",
    "current": 35.4,
-   "with_ah": 34.7,
-   "with_bis": 35.3,
+   "with_ah": 34.4,
+   "with_bis": 35.2,
    "pct": 100
   },
   {
    "stat": "Health (est.)",
    "current": 1490,
-   "with_ah": 1260,
+   "with_ah": 1230,
    "with_bis": 1330,
    "pct": 100
   }
@@ -83,9 +83,9 @@
  "gap": {
   "Agility": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": -2
+    "amount": -1
    },
    {
     "item": "Erudite's Amulet",
@@ -98,14 +98,9 @@
     "amount": -1
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": -6
-   },
-   {
-    "item": "Scaled Leather Tunic of the Tiger",
-    "slot": "Chest",
-    "amount": 2
    },
    {
     "item": "Footpads of the Fang",
@@ -120,9 +115,9 @@
   ],
   "Strength": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": 8
+    "amount": 9
    },
    {
     "item": "Infiltrator Shoulders of the Tiger",
@@ -130,14 +125,14 @@
     "amount": 6
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": 7
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 4
+    "amount": 2
    },
    {
     "item": "Gloves of the Fang",
@@ -157,7 +152,7 @@
   ],
   "Stamina": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
     "amount": -13
    },
@@ -167,7 +162,7 @@
     "amount": 3
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -3
    },
@@ -180,7 +175,7 @@
   "Intellect": [],
   "Spirit": [
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -3
    },
@@ -192,9 +187,9 @@
   ],
   "Armor": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": -5
+    "amount": -4
    },
    {
     "item": "Infiltrator Shoulders of the Tiger",
@@ -202,14 +197,14 @@
     "amount": 6
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": 3
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 13
+    "amount": 7
    },
    {
     "item": "Gloves of the Fang",
@@ -229,9 +224,9 @@
   ],
   "Attack Power": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": 6
+    "amount": 8
    },
    {
     "item": "Erudite's Amulet",
@@ -244,14 +239,14 @@
     "amount": 5
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": 1
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 6
+    "amount": 2
    },
    {
     "item": "Gloves of the Fang",
@@ -276,7 +271,7 @@
   ],
   "Health (est.)": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
     "amount": -130
    },
@@ -286,7 +281,7 @@
     "amount": 30
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
     "amount": -30
    },
@@ -298,9 +293,9 @@
   ],
   "Main Hand DPS": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": 0.4
+    "amount": 0.6
    },
    {
     "item": "Erudite's Amulet",
@@ -313,14 +308,14 @@
     "amount": 0.4
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": 0.1
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 0.4
+    "amount": 0.1
    },
    {
     "item": "Gloves of the Fang",
@@ -345,9 +340,9 @@
   ],
   "Off Hand DPS": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
-    "amount": 0.2
+    "amount": 0.3
    },
    {
     "item": "Erudite's Amulet",
@@ -360,14 +355,14 @@
     "amount": 0.2
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": 0.0
    },
    {
-    "item": "Scaled Leather Tunic of the Tiger",
+    "item": "Wrangler's Wraps of the Tiger",
     "slot": "Chest",
-    "amount": 0.2
+    "amount": 0.1
    },
    {
     "item": "Gloves of the Fang",
@@ -392,7 +387,7 @@
   ],
   "Ranged DPS": [
    {
-    "item": "Scaled Leather Headband of the Tiger",
+    "item": "Infiltrator Cap of the Tiger",
     "slot": "Head",
     "amount": -0.1
    },
@@ -407,14 +402,9 @@
     "amount": -0.1
    },
    {
-    "item": "Marauder's Cloak of Strength",
+    "item": "Conjurer's Cloak of Strength",
     "slot": "Back",
     "amount": -0.4
-   },
-   {
-    "item": "Scaled Leather Tunic of the Tiger",
-    "slot": "Chest",
-    "amount": 0.1
    },
    {
     "item": "Footpads of the Fang",
@@ -448,44 +438,44 @@
     "score": 13.9
    },
    "best": {
-    "name": "Scaled Leather Headband of the Tiger",
+    "name": "Infiltrator Cap of the Tiger",
     "stats": {
-     "agi": 8,
-     "str": 8,
+     "agi": 9,
+     "str": 9,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 79,
+     "armor": 80,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 16.0,
-    "price": 49999,
-    "qty": 3,
+    "score": 18.0,
+    "price": 40500,
+    "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 4g 99s"
+    "source": "Auction House \u00b7 4g 05s"
    },
    "value": {
-    "name": "Scaled Leather Headband of the Tiger",
+    "name": "Infiltrator Cap of the Tiger",
     "stats": {
-     "agi": 8,
-     "str": 8,
+     "agi": 9,
+     "str": 9,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 79,
+     "armor": 80,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 16.0,
-    "price": 49999,
-    "qty": 3,
-    "gain": 2.1,
-    "per_gold": 0.4
+    "score": 18.0,
+    "price": 40500,
+    "qty": 1,
+    "gain": 4.1,
+    "per_gold": 1.0
    }
   },
   {
@@ -561,16 +551,16 @@
      "dmg": ""
     },
     "score": 12.0,
-    "price": 29500,
-    "qty": 1,
+    "price": 25000,
+    "qty": 4,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 95s"
+    "source": "Auction House \u00b7 2g 50s"
    },
    "value": {
-    "name": "Infiltrator Shoulders of the Tiger",
+    "name": "Infiltrator Shoulders of Strength",
     "stats": {
-     "agi": 6,
-     "str": 6,
+     "agi": 0,
+     "str": 9,
      "sta": 0,
      "int": 0,
      "spi": 0,
@@ -580,11 +570,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 12.0,
-    "price": 29500,
-    "qty": 1,
-    "gain": 5.0,
-    "per_gold": 1.7
+    "score": 9.0,
+    "price": 7499,
+    "qty": 6,
+    "gain": 2.0,
+    "per_gold": 2.7
    }
   },
   {
@@ -606,7 +596,7 @@
     "score": 6.0
    },
    "best": {
-    "name": "Marauder's Cloak of Strength",
+    "name": "Conjurer's Cloak of Strength",
     "stats": {
      "agi": 0,
      "str": 7,
@@ -620,13 +610,13 @@
      "dmg": ""
     },
     "score": 7.0,
-    "price": 2713,
-    "qty": 1,
+    "price": 1989,
+    "qty": 7,
     "kind": "AH best",
-    "source": "Auction House \u00b7 27s"
+    "source": "Auction House \u00b7 19s"
    },
    "value": {
-    "name": "Marauder's Cloak of Strength",
+    "name": "Conjurer's Cloak of Strength",
     "stats": {
      "agi": 0,
      "str": 7,
@@ -640,10 +630,10 @@
      "dmg": ""
     },
     "score": 7.0,
-    "price": 2713,
-    "qty": 1,
+    "price": 1989,
+    "qty": 7,
     "gain": 1.0,
-    "per_gold": 3.7
+    "per_gold": 5.0
    }
   },
   {
@@ -665,44 +655,44 @@
     "score": 12.9
    },
    "best": {
-    "name": "Scaled Leather Tunic of the Tiger",
+    "name": "Wrangler's Wraps of the Tiger",
     "stats": {
-     "agi": 9,
-     "str": 9,
+     "agi": 7,
+     "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 98,
+     "armor": 92,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 18.0,
-    "price": 20000,
+    "score": 14.0,
+    "price": 32896,
     "qty": 1,
     "kind": "AH best",
-    "source": "Auction House \u00b7 2g 00s"
+    "source": "Auction House \u00b7 3g 28s"
    },
    "value": {
-    "name": "Scaled Leather Tunic of the Tiger",
+    "name": "Wrangler's Wraps of the Tiger",
     "stats": {
-     "agi": 9,
-     "str": 9,
+     "agi": 7,
+     "str": 7,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 98,
+     "armor": 92,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 18.0,
-    "price": 20000,
+    "score": 14.0,
+    "price": 32896,
     "qty": 1,
-    "gain": 5.1,
-    "per_gold": 2.5
+    "gain": 1.1,
+    "per_gold": 0.3
    }
   },
   {
@@ -781,26 +771,7 @@
     "bracket": 20,
     "kind": "Timesaver best"
    },
-   "value": {
-    "name": "Ursol'lok's Paws",
-    "stats": {
-     "agi": 0,
-     "str": 0,
-     "sta": 6,
-     "int": 0,
-     "spi": 0,
-     "armor": 61,
-     "ap": 18,
-     "dps": 0.0,
-     "speed": 0.0,
-     "dmg": ""
-    },
-    "score": 19.8,
-    "price": 27650,
-    "qty": 1,
-    "gain": 6.9,
-    "per_gold": 2.5
-   }
+   "value": null
   },
   {
    "slot": "WAIST",
@@ -879,7 +850,7 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Scaled Leather Leggings of the Tiger",
+    "name": "Cutthroat's Pants of the Tiger",
     "stats": {
      "agi": 9,
      "str": 9,
@@ -893,10 +864,10 @@
      "dmg": ""
     },
     "score": 18.0,
-    "price": 17385,
-    "qty": 1,
+    "price": 21163,
+    "qty": 2,
     "gain": 1.8,
-    "per_gold": 1.0
+    "per_gold": 0.9
    }
   },
   {
@@ -938,24 +909,24 @@
     "kind": "Timesaver best"
    },
    "value": {
-    "name": "Scaled Leather Boots of the Tiger",
+    "name": "Infiltrator Boots of the Tiger",
     "stats": {
      "agi": 6,
      "str": 6,
      "sta": 0,
      "int": 0,
      "spi": 0,
-     "armor": 65,
+     "armor": 68,
      "ap": 0,
      "dps": 0.0,
      "speed": 0.0,
      "dmg": ""
     },
     "score": 12.0,
-    "price": 20800,
-    "qty": 1,
+    "price": 27400,
+    "qty": 2,
     "gain": 2.2,
-    "per_gold": 1.1
+    "per_gold": 0.8
    }
   },
   {
@@ -991,18 +962,18 @@
      "dmg": ""
     },
     "score": 10.0,
-    "price": 54000,
-    "qty": 1,
+    "price": 33099,
+    "qty": 2,
     "kind": "AH best",
-    "source": "Auction House \u00b7 5g 40s"
+    "source": "Auction House \u00b7 3g 30s"
    },
    "value": {
-    "name": "Tundra Ring of the Falcon",
+    "name": "Tundra Ring of Eluding",
     "stats": {
-     "agi": 5,
+     "agi": 2,
      "str": 0,
      "sta": 0,
-     "int": 5,
+     "int": 0,
      "spi": 0,
      "armor": 0,
      "ap": 0,
@@ -1010,11 +981,11 @@
      "speed": 0.0,
      "dmg": ""
     },
-    "score": 5.0,
-    "price": 9896,
-    "qty": 1,
-    "gain": 5.0,
-    "per_gold": 5.1
+    "score": 2.0,
+    "price": 3498,
+    "qty": 4,
+    "gain": 2.0,
+    "per_gold": 5.7
    }
   },
   {
